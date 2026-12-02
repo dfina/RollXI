@@ -1182,3 +1182,31 @@ club by club with their BDFutbol final tables. Each already had the correct
 season from 2020–21 through 2025–26. This block contributes 120 squads,
 bringing coverage across all verified Serie A seasons to 228 squads in
 12 editions. The older expansion resumes at 1993–94.
+
+## Roll XI Serie A 1993–94 coverage expansion
+
+3 December 2026
+
+The [RSSSF final table](https://www.rsssf.org/tablesi/ital94.html) confirms
+the 18-club field. [BDFutbol's season index](https://www.bdfutbol.com/en/t/tita1993-94.html)
+links to the club pages used to select the two goalkeepers and 14 outfield
+players for each of the 17 newly playable squads. Selection uses league
+minutes, with appearances as the outfield tie-breaker. For clubs that used
+one goalkeeper throughout the league, the second slot goes to the most
+frequently named reserve: Giulio Nuciari at Sampdoria, Fernando Orsi at Lazio,
+and Rino Gandini at Piacenza. AC Milan keeps its existing 18-player squad.
+
+Inter and Parma keep their canonical IDs and European honours. Inter's squad
+includes Nicola Berti, who scored the winner in the first leg of the
+[UEFA Cup final](https://www.uefa.com/uefaeuropaleague/news/0126-0e6a122e9b86-07c6c6e05d2c-1000--1993-94-inter-reclaim-uefa-cup/),
+in place of the lowest-minute outfielder in the standard cut. The
+[UEFA Champions League record](https://www.uefa.com/uefachampionsleague/match/51078--milan-vs-barcelona/)
+confirms AC Milan as winner and Barcelona as runner-up. The
+[RSSSF European results](https://www.rsssf.org/ec/ec199394.html)
+support the added competition links for Cagliari, Juventus, Lazio, and Torino.
+
+The career-tier-v4 recalibration incorporates the new season records. Initial
+ratings use league performance, player participation, nearby Roll XI ratings
+where available, and editorial adjustments for established players.
+Verified Serie A coverage now totals 246 squads across 13 seasons.
+The next backward expansion is 1992–93.

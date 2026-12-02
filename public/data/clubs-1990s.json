@@ -125,7 +125,7 @@
         {
           "n": "Jürgen Kohler",
           "p": "DF",
-          "r": 82,
+          "r": 81,
           "nat": "Germany",
           "dp": [
             "CB"
@@ -932,7 +932,7 @@
         {
           "n": "Andoni Zubizarreta",
           "p": "GK",
-          "r": 89,
+          "r": 90,
           "nat": "Spain",
           "dp": [
             "GK"
@@ -942,7 +942,7 @@
         {
           "n": "Carles Busquets",
           "p": "GK",
-          "r": 74,
+          "r": 75,
           "nat": "Spain",
           "dp": [
             "GK"
@@ -952,7 +952,7 @@
         {
           "n": "Albert Ferrer",
           "p": "DF",
-          "r": 82,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "RB"
@@ -962,7 +962,7 @@
         {
           "n": "Nando",
           "p": "DF",
-          "r": 80,
+          "r": 81,
           "nat": "Spain",
           "dp": [
             "CB"
@@ -983,7 +983,7 @@
         {
           "n": "Juan Carlos",
           "p": "DF",
-          "r": 78,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "LB"
@@ -993,7 +993,7 @@
         {
           "n": "Miguel Ángel Nadal",
           "p": "DF",
-          "r": 84,
+          "r": 85,
           "nat": "Spain",
           "dp": [
             "CB",
@@ -1014,7 +1014,7 @@
         {
           "n": "Pep Guardiola",
           "p": "MF",
-          "r": 85,
+          "r": 86,
           "nat": "Spain",
           "dp": [
             "DM",
@@ -1025,7 +1025,7 @@
         {
           "n": "José Mari Bakero",
           "p": "MF",
-          "r": 85,
+          "r": 86,
           "nat": "Spain",
           "dp": [
             "AM",
@@ -1036,7 +1036,7 @@
         {
           "n": "Eusebio Sacristán",
           "p": "MF",
-          "r": 82,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "CM"
@@ -1046,7 +1046,7 @@
         {
           "n": "Guillermo Amor",
           "p": "MF",
-          "r": 82,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "CM"
@@ -1056,7 +1056,7 @@
         {
           "n": "Jon Andoni Goikoetxea",
           "p": "MF",
-          "r": 81,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "RW"
@@ -1066,7 +1066,7 @@
         {
           "n": "Txiki Begiristain",
           "p": "MF",
-          "r": 83,
+          "r": 84,
           "nat": "Spain",
           "dp": [
             "LW",
@@ -1077,7 +1077,7 @@
         {
           "n": "Michael Laudrup",
           "p": "MF",
-          "r": 90,
+          "r": 91,
           "nat": "Denmark",
           "dp": [
             "AM",
@@ -1088,7 +1088,7 @@
         {
           "n": "Hristo Stoichkov",
           "p": "FW",
-          "r": 90,
+          "r": 91,
           "nat": "Bulgaria",
           "dp": [
             "LW",
@@ -1099,7 +1099,7 @@
         {
           "n": "Julio Salinas",
           "p": "FW",
-          "r": 82,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "CF"
@@ -1769,7 +1769,7 @@
         {
           "n": "Sebastiano Rossi",
           "p": "GK",
-          "r": 80,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -1800,7 +1800,7 @@
         {
           "n": "Alessandro Costacurta",
           "p": "DF",
-          "r": 81,
+          "r": 82,
           "nat": "Italy",
           "dp": [
             "CB"
@@ -1884,7 +1884,7 @@
         {
           "n": "Stefano Eranio",
           "p": "MF",
-          "r": 76,
+          "r": 77,
           "nat": "Italy",
           "dp": [
             "RM",
@@ -1895,7 +1895,7 @@
         {
           "n": "Zvonimir Boban",
           "p": "MF",
-          "r": 81,
+          "r": 82,
           "nat": "Croatia",
           "dp": [
             "AM"
@@ -2350,7 +2350,7 @@
         {
           "n": "Franck Sauzée",
           "p": "MF",
-          "r": 79,
+          "r": 78,
           "nat": "France",
           "dp": [
             "CM"
@@ -2677,7 +2677,7 @@
         {
           "n": "Sebastiano Rossi",
           "p": "GK",
-          "r": 81,
+          "r": 84,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -2687,7 +2687,7 @@
         {
           "n": "Mario Ielpo",
           "p": "GK",
-          "r": 69,
+          "r": 73,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -2697,7 +2697,7 @@
         {
           "n": "Mauro Tassotti",
           "p": "DF",
-          "r": 79,
+          "r": 83,
           "nat": "Italy",
           "dp": [
             "RB"
@@ -2707,7 +2707,7 @@
         {
           "n": "Franco Baresi",
           "p": "DF",
-          "r": 88,
+          "r": 91,
           "nat": "Italy",
           "dp": [
             "SW",
@@ -2718,7 +2718,7 @@
         {
           "n": "Alessandro Costacurta",
           "p": "DF",
-          "r": 81,
+          "r": 85,
           "nat": "Italy",
           "dp": [
             "CB"
@@ -2728,7 +2728,7 @@
         {
           "n": "Paolo Maldini",
           "p": "DF",
-          "r": 87,
+          "r": 91,
           "nat": "Italy",
           "dp": [
             "LB",
@@ -2739,7 +2739,7 @@
         {
           "n": "Filippo Galli",
           "p": "DF",
-          "r": 75,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "CB"
@@ -2749,7 +2749,7 @@
         {
           "n": "Christian Panucci",
           "p": "DF",
-          "r": 77,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "RB",
@@ -2760,7 +2760,7 @@
         {
           "n": "Marcel Desailly",
           "p": "MF",
-          "r": 83,
+          "r": 87,
           "nat": "France",
           "dp": [
             "DM",
@@ -2771,7 +2771,7 @@
         {
           "n": "Demetrio Albertini",
           "p": "MF",
-          "r": 81,
+          "r": 84,
           "nat": "Italy",
           "dp": [
             "CM"
@@ -2781,7 +2781,7 @@
         {
           "n": "Roberto Donadoni",
           "p": "MF",
-          "r": 82,
+          "r": 85,
           "nat": "Italy",
           "dp": [
             "RW",
@@ -2792,7 +2792,7 @@
         {
           "n": "Stefano Eranio",
           "p": "MF",
-          "r": 76,
+          "r": 80,
           "nat": "Italy",
           "dp": [
             "RM",
@@ -2803,7 +2803,7 @@
         {
           "n": "Zvonimir Boban",
           "p": "MF",
-          "r": 82,
+          "r": 86,
           "nat": "Croatia",
           "dp": [
             "AM"
@@ -2813,7 +2813,7 @@
         {
           "n": "Dejan Savićević",
           "p": "FW",
-          "r": 85,
+          "r": 89,
           "nat": "Yugoslavia",
           "dp": [
             "AM",
@@ -2824,7 +2824,7 @@
         {
           "n": "Daniele Massaro",
           "p": "FW",
-          "r": 78,
+          "r": 82,
           "nat": "Italy",
           "dp": [
             "CF"
@@ -2834,7 +2834,7 @@
         {
           "n": "Marco Simone",
           "p": "FW",
-          "r": 77,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "CF"
@@ -2844,7 +2844,7 @@
         {
           "n": "Jean-Pierre Papin",
           "p": "FW",
-          "r": 82,
+          "r": 85,
           "nat": "France",
           "dp": [
             "CF"
@@ -2854,7 +2854,7 @@
         {
           "n": "Florin Răducioiu",
           "p": "FW",
-          "r": 75,
+          "r": 80,
           "nat": "Romania",
           "dp": [
             "CF"
@@ -2864,16 +2864,16 @@
       ],
       "euro": [
         {
-          "comp": "EC",
+          "comp": "UCL",
           "season": "1993-94"
         }
       ],
       "role": "roster",
       "achievements": [
         {
-          "comp": "EC",
+          "comp": "UCL",
           "season": "1993-94",
-          "stage": "MAIN"
+          "stage": "W"
         }
       ]
     },
@@ -3138,7 +3138,7 @@
         {
           "n": "Andoni Zubizarreta",
           "p": "GK",
-          "r": 85,
+          "r": 88,
           "nat": "Spain",
           "dp": [
             "GK"
@@ -3148,7 +3148,7 @@
         {
           "n": "Carles Busquets",
           "p": "GK",
-          "r": 72,
+          "r": 75,
           "nat": "Spain",
           "dp": [
             "GK"
@@ -3158,7 +3158,7 @@
         {
           "n": "Albert Ferrer",
           "p": "DF",
-          "r": 79,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "RB"
@@ -3168,7 +3168,7 @@
         {
           "n": "Sergi Barjuán",
           "p": "DF",
-          "r": 77,
+          "r": 80,
           "nat": "Spain",
           "dp": [
             "LB"
@@ -3178,7 +3178,7 @@
         {
           "n": "Ronald Koeman",
           "p": "DF",
-          "r": 87,
+          "r": 90,
           "nat": "Netherlands",
           "dp": [
             "SW",
@@ -3189,7 +3189,7 @@
         {
           "n": "Miguel Ángel Nadal",
           "p": "DF",
-          "r": 82,
+          "r": 85,
           "nat": "Spain",
           "dp": [
             "CB",
@@ -3200,7 +3200,7 @@
         {
           "n": "Nando",
           "p": "DF",
-          "r": 76,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "CB"
@@ -3210,7 +3210,7 @@
         {
           "n": "Juan Carlos",
           "p": "DF",
-          "r": 74,
+          "r": 77,
           "nat": "Spain",
           "dp": [
             "LB"
@@ -3220,7 +3220,7 @@
         {
           "n": "Pep Guardiola",
           "p": "MF",
-          "r": 82,
+          "r": 85,
           "nat": "Spain",
           "dp": [
             "DM",
@@ -3231,7 +3231,7 @@
         {
           "n": "José Mari Bakero",
           "p": "MF",
-          "r": 81,
+          "r": 84,
           "nat": "Spain",
           "dp": [
             "AM",
@@ -3242,7 +3242,7 @@
         {
           "n": "Guillermo Amor",
           "p": "MF",
-          "r": 80,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "CM"
@@ -3252,7 +3252,7 @@
         {
           "n": "Eusebio Sacristán",
           "p": "MF",
-          "r": 78,
+          "r": 81,
           "nat": "Spain",
           "dp": [
             "CM"
@@ -3262,7 +3262,7 @@
         {
           "n": "Txiki Begiristain",
           "p": "MF",
-          "r": 79,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "LW",
@@ -3273,7 +3273,7 @@
         {
           "n": "Michael Laudrup",
           "p": "MF",
-          "r": 87,
+          "r": 90,
           "nat": "Denmark",
           "dp": [
             "AM",
@@ -3284,7 +3284,7 @@
         {
           "n": "Jon Andoni Goikoetxea",
           "p": "MF",
-          "r": 77,
+          "r": 80,
           "nat": "Spain",
           "dp": [
             "RW"
@@ -3294,7 +3294,7 @@
         {
           "n": "Hristo Stoichkov",
           "p": "FW",
-          "r": 87,
+          "r": 90,
           "nat": "Bulgaria",
           "dp": [
             "LW",
@@ -3305,7 +3305,7 @@
         {
           "n": "Romário",
           "p": "FW",
-          "r": 88,
+          "r": 92,
           "nat": "Brazil",
           "dp": [
             "CF"
@@ -3315,7 +3315,7 @@
         {
           "n": "Julio Salinas",
           "p": "FW",
-          "r": 78,
+          "r": 81,
           "nat": "Spain",
           "dp": [
             "CF"
@@ -3325,16 +3325,16 @@
       ],
       "euro": [
         {
-          "comp": "EC",
+          "comp": "UCL",
           "season": "1993-94"
         }
       ],
       "role": "roster",
       "achievements": [
         {
-          "comp": "EC",
+          "comp": "UCL",
           "season": "1993-94",
-          "stage": "MAIN"
+          "stage": "RU"
         }
       ]
     },
@@ -3533,25 +3533,187 @@
       "id": "uefa-inter-199394",
       "club": "Inter",
       "country": "Italy",
+      "league": "ITA",
       "season": "1993-94",
-      "comps": [
-        "UEFA"
-      ],
-      "rating": 82,
       "kit": [
         "#1E71B8",
         "#000000"
       ],
       "crest": null,
-      "scorers": [
-        "Berti"
+      "players": [
+        {
+          "n": "Walter Zenga",
+          "p": "GK",
+          "r": 83,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Beniamino Abate",
+          "p": "GK",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Dennis Bergkamp",
+          "p": "FW",
+          "r": 90,
+          "nat": "Netherlands",
+          "dp": [
+            "SS"
+          ],
+          "rBase": 85
+        },
+        {
+          "n": "Antonio Paganin",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Sergio Battistini",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 66
+        },
+        {
+          "n": "Antonio Manicone",
+          "p": "MF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Giuseppe Bergomi",
+          "p": "DF",
+          "r": 84,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Davide Fontolan",
+          "p": "FW",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Rubén Sosa",
+          "p": "FW",
+          "r": 87,
+          "nat": "Uruguay",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 83
+        },
+        {
+          "n": "Angelo Orlando",
+          "p": "DF",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Wim Jonk",
+          "p": "MF",
+          "r": 79,
+          "nat": "Netherlands",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Igor Shalimov",
+          "p": "MF",
+          "r": 77,
+          "nat": "Russia",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Riccardo Ferri",
+          "p": "DF",
+          "r": 80,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Massimo Paganin",
+          "p": "DF",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Paolo Tramezzani",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Nicola Berti",
+          "p": "MF",
+          "r": 85,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 81
+        }
       ],
-      "role": "stub",
+      "role": "roster",
       "achievements": [
         {
           "comp": "UEFA",
           "season": "1993-94",
           "stage": "W"
+        }
+      ],
+      "euro": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94"
         }
       ]
     },
@@ -3559,25 +3721,188 @@
       "id": "cwc-parma-199394",
       "club": "Parma",
       "country": "Italy",
+      "league": "ITA",
       "season": "1993-94",
-      "comps": [
-        "CWC"
-      ],
-      "rating": 82,
       "kit": [
         "#FFD200",
         "#0046AA"
       ],
       "crest": null,
-      "scorers": [
-        "Brolin"
+      "players": [
+        {
+          "n": "Luca Bucci",
+          "p": "GK",
+          "r": 81,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Marco Ballotta",
+          "p": "GK",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Lorenzo Minotti",
+          "p": "DF",
+          "r": 80,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Gianfranco Zola",
+          "p": "FW",
+          "r": 88,
+          "nat": "Italy",
+          "dp": [
+            "SS",
+            "AM"
+          ],
+          "rBase": 86
+        },
+        {
+          "n": "Massimo Crippa",
+          "p": "MF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Luigi Apolloni",
+          "p": "DF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Tomas Brolin",
+          "p": "MF",
+          "r": 81,
+          "nat": "Sweden",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Antonio Benarrivo",
+          "p": "DF",
+          "r": 82,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Alberto Di Chiara",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Faustino Asprilla",
+          "p": "FW",
+          "r": 84,
+          "nat": "Colombia",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 81
+        },
+        {
+          "n": "Roberto Sensini",
+          "p": "DF",
+          "r": 81,
+          "nat": "Argentina",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Daniele Zoratto",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Alessandro Melli",
+          "p": "FW",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Gabriele Pin",
+          "p": "MF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Georges Grün",
+          "p": "DF",
+          "r": 76,
+          "nat": "Belgium",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Davide Balleri",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 72
+        }
       ],
-      "role": "stub",
+      "role": "roster",
       "achievements": [
         {
           "comp": "CWC",
           "season": "1993-94",
           "stage": "RU"
+        }
+      ],
+      "euro": [
+        {
+          "comp": "CWC",
+          "season": "1993-94"
         }
       ]
     },
@@ -3606,7 +3931,7 @@
         {
           "n": "Mario Ielpo",
           "p": "GK",
-          "r": 71,
+          "r": 72,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -3669,7 +3994,7 @@
         {
           "n": "Filippo Galli",
           "p": "DF",
-          "r": 77,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "CB"
@@ -3679,7 +4004,7 @@
         {
           "n": "Marcel Desailly",
           "p": "MF",
-          "r": 85,
+          "r": 86,
           "nat": "France",
           "dp": [
             "DM",
@@ -3732,7 +4057,7 @@
         {
           "n": "Dejan Savićević",
           "p": "FW",
-          "r": 87,
+          "r": 88,
           "nat": "Yugoslavia",
           "dp": [
             "AM",
@@ -3754,7 +4079,7 @@
         {
           "n": "Paolo Di Canio",
           "p": "FW",
-          "r": 80,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "AM",
@@ -4247,7 +4572,7 @@
         {
           "n": "Angelo Peruzzi",
           "p": "GK",
-          "r": 84,
+          "r": 83,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -4368,7 +4693,7 @@
         {
           "n": "Roberto Baggio",
           "p": "FW",
-          "r": 88,
+          "r": 89,
           "nat": "Italy",
           "dp": [
             "SS",
@@ -4399,7 +4724,7 @@
         {
           "n": "Didier Deschamps",
           "p": "MF",
-          "r": 81,
+          "r": 82,
           "nat": "France",
           "dp": [
             "DM",
@@ -4630,7 +4955,7 @@
         {
           "n": "Luca Bucci",
           "p": "GK",
-          "r": 79,
+          "r": 80,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -4640,7 +4965,7 @@
         {
           "n": "Giovanni Galli",
           "p": "GK",
-          "r": 81,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -4660,7 +4985,7 @@
         {
           "n": "Gianfranco Zola",
           "p": "FW",
-          "r": 87,
+          "r": 88,
           "nat": "Italy",
           "dp": [
             "SS",
@@ -4761,7 +5086,7 @@
         {
           "n": "Marco Branca",
           "p": "FW",
-          "r": 79,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "CF"
@@ -4959,7 +5284,7 @@
         {
           "n": "Mario Ielpo",
           "p": "GK",
-          "r": 70,
+          "r": 71,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -4969,7 +5294,7 @@
         {
           "n": "Marcel Desailly",
           "p": "MF",
-          "r": 84,
+          "r": 85,
           "nat": "France",
           "dp": [
             "DM",
@@ -5001,7 +5326,7 @@
         {
           "n": "Christian Panucci",
           "p": "DF",
-          "r": 79,
+          "r": 80,
           "nat": "Italy",
           "dp": [
             "RB",
@@ -5066,7 +5391,7 @@
         {
           "n": "Stefano Eranio",
           "p": "MF",
-          "r": 77,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "RM",
@@ -5474,7 +5799,7 @@
         {
           "n": "Jonas Thern",
           "p": "MF",
-          "r": 81,
+          "r": 80,
           "nat": "Sweden",
           "dp": [
             "CM"
@@ -5542,7 +5867,7 @@
         {
           "n": "Davide Pinato",
           "p": "GK",
-          "r": 70,
+          "r": 69,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -5585,7 +5910,7 @@
         {
           "n": "Mauro Valentini",
           "p": "DF",
-          "r": 75,
+          "r": 74,
           "nat": "Italy",
           "dp": [
             "CB"
@@ -5960,7 +6285,7 @@
         {
           "n": "Beniamino Abate",
           "p": "GK",
-          "r": 68,
+          "r": 69,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -6595,7 +6920,7 @@
         {
           "n": "Giovanni Piacentini",
           "p": "MF",
-          "r": 74,
+          "r": 75,
           "nat": "Italy",
           "dp": [
             "CM",
@@ -6801,7 +7126,7 @@
         {
           "n": "Marco Branca",
           "p": "FW",
-          "r": 78,
+          "r": 77,
           "nat": "Italy",
           "dp": [
             "CF"
@@ -7955,7 +8280,7 @@
         {
           "n": "Hristo Stoichkov",
           "p": "FW",
-          "r": 87,
+          "r": 88,
           "nat": "Bulgaria",
           "dp": [
             "LW",
@@ -8241,7 +8566,7 @@
         {
           "n": "Walter Zenga",
           "p": "GK",
-          "r": 74,
+          "r": 75,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -8357,7 +8682,7 @@
         {
           "n": "Stefano Sacchetti",
           "p": "DF",
-          "r": 70,
+          "r": 71,
           "nat": "Italy",
           "dp": [
             "CB"
@@ -9155,7 +9480,7 @@
             "SW",
             "CB"
           ],
-          "r": 85,
+          "r": 86,
           "rBase": 84
         },
         {
@@ -9286,7 +9611,7 @@
             "RM",
             "AM"
           ],
-          "r": 76,
+          "r": 77,
           "rBase": 76
         }
       ],
@@ -10199,7 +10524,7 @@
         {
           "n": "Andreas Möller",
           "p": "MF",
-          "r": 81,
+          "r": 82,
           "nat": "Germany",
           "dp": [
             "AM"
@@ -10354,7 +10679,7 @@
           "dp": [
             "CB"
           ],
-          "r": 77,
+          "r": 78,
           "rBase": 77
         },
         {
@@ -10743,7 +11068,7 @@
           "dp": [
             "CB"
           ],
-          "r": 70,
+          "r": 71,
           "rBase": 71
         },
         {
@@ -10927,7 +11252,7 @@
           "dp": [
             "CB"
           ],
-          "r": 74,
+          "r": 75,
           "rBase": 74
         },
         {
@@ -10979,7 +11304,7 @@
           "dp": [
             "CM"
           ],
-          "r": 78,
+          "r": 79,
           "rBase": 78
         },
         {
@@ -11089,7 +11414,7 @@
         {
           "n": "Sergio Porrini",
           "p": "DF",
-          "r": 79,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "RB"
@@ -11877,7 +12202,7 @@
             "CB",
             "DM"
           ],
-          "r": 81,
+          "r": 80,
           "rBase": 81
         },
         {
@@ -12105,7 +12430,7 @@
           "dp": [
             "CM"
           ],
-          "r": 72,
+          "r": 73,
           "rBase": 72
         },
         {
@@ -12444,7 +12769,7 @@
             "RB",
             "CB"
           ],
-          "r": 74,
+          "r": 75,
           "rBase": 74
         },
         {
@@ -12704,7 +13029,7 @@
             "CM",
             "AM"
           ],
-          "r": 74,
+          "r": 73,
           "rBase": 73
         },
         {
@@ -12820,7 +13145,7 @@
             "LB",
             "LWB"
           ],
-          "r": 71,
+          "r": 72,
           "rBase": 72
         },
         {
@@ -13998,7 +14323,7 @@
             "CM",
             "DM"
           ],
-          "r": 71,
+          "r": 72,
           "rBase": 71
         },
         {
@@ -15045,7 +15370,7 @@
         {
           "n": "Michele Serena",
           "p": "DF",
-          "r": 72,
+          "r": 73,
           "nat": "Italy",
           "dp": [
             "LB",
@@ -15518,7 +15843,7 @@
         {
           "n": "Antonio Conte",
           "p": "MF",
-          "r": 81,
+          "r": 82,
           "nat": "Italy",
           "dp": [
             "CM"
@@ -16495,7 +16820,7 @@
           "dp": [
             "CB"
           ],
-          "r": 68,
+          "r": 69,
           "rBase": 68
         },
         {
@@ -16931,7 +17256,7 @@
           "dp": [
             "GK"
           ],
-          "r": 77,
+          "r": 76,
           "rBase": 77
         },
         {
@@ -17502,7 +17827,7 @@
             "RB",
             "RWB"
           ],
-          "r": 80,
+          "r": 79,
           "rBase": 80
         },
         {
@@ -20426,7 +20751,7 @@
           "dp": [
             "RB"
           ],
-          "r": 70,
+          "r": 71,
           "rBase": 71
         },
         {
@@ -22101,7 +22426,7 @@
         {
           "n": "Sergi Barjuán",
           "p": "DF",
-          "r": 77,
+          "r": 78,
           "nat": "Spain",
           "dp": [
             "LB"
@@ -22122,7 +22447,7 @@
         {
           "n": "Pep Guardiola",
           "p": "MF",
-          "r": 79,
+          "r": 80,
           "nat": "Spain",
           "dp": [
             "DM",
@@ -23063,7 +23388,7 @@
             "DM",
             "CM"
           ],
-          "r": 76,
+          "r": 75,
           "rBase": 75
         },
         {
@@ -23363,7 +23688,7 @@
             "CM",
             "DM"
           ],
-          "r": 71,
+          "r": 72,
           "rBase": 72
         }
       ],
@@ -23432,7 +23757,7 @@
             "RB",
             "CB"
           ],
-          "r": 77,
+          "r": 78,
           "rBase": 77
         },
         {
@@ -24455,7 +24780,7 @@
             "ST",
             "CF"
           ],
-          "r": 74,
+          "r": 75,
           "rBase": 74
         },
         {
@@ -24671,7 +24996,7 @@
             "ST",
             "CF"
           ],
-          "r": 72,
+          "r": 73,
           "rBase": 72
         }
       ],
@@ -25098,7 +25423,7 @@
           "dp": [
             "GK"
           ],
-          "r": 75,
+          "r": 76,
           "rBase": 75
         },
         {
@@ -25918,7 +26243,7 @@
         {
           "n": "Roberto Rambaudi",
           "p": "FW",
-          "r": 77,
+          "r": 76,
           "nat": "Italy",
           "dp": [
             "FW"
@@ -25938,7 +26263,7 @@
         {
           "n": "Giuseppe Signori",
           "p": "FW",
-          "r": 85,
+          "r": 86,
           "nat": "Italy",
           "dp": [
             "CF",
@@ -26243,7 +26568,7 @@
         {
           "n": "Giuseppe Bergomi",
           "p": "DF",
-          "r": 79,
+          "r": 80,
           "nat": "Italy",
           "dp": [
             "RB"
@@ -26253,7 +26578,7 @@
         {
           "n": "Nicola Berti",
           "p": "MF",
-          "r": 77,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -26263,7 +26588,7 @@
         {
           "n": "Angelo Orlando",
           "p": "DF",
-          "r": 74,
+          "r": 76,
           "nat": "Italy",
           "dp": [
             "LB"
@@ -26273,7 +26598,7 @@
         {
           "n": "Wim Jonk",
           "p": "MF",
-          "r": 74,
+          "r": 76,
           "nat": "Netherlands",
           "dp": [
             "MF"
@@ -26323,7 +26648,7 @@
         {
           "n": "Dennis Bergkamp",
           "p": "FW",
-          "r": 85,
+          "r": 87,
           "nat": "Netherlands",
           "dp": [
             "SS"
@@ -26343,7 +26668,7 @@
         {
           "n": "Rubén Sosa",
           "p": "FW",
-          "r": 73,
+          "r": 76,
           "nat": "Uruguay",
           "dp": [
             "FW"
@@ -26363,7 +26688,7 @@
         {
           "n": "Davide Fontolan",
           "p": "FW",
-          "r": 73,
+          "r": 74,
           "nat": "Italy",
           "dp": [
             "FW"
@@ -26600,7 +26925,7 @@
         {
           "n": "Walter Zenga",
           "p": "GK",
-          "r": 77,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -26610,7 +26935,7 @@
         {
           "n": "Giulio Nuciari",
           "p": "GK",
-          "r": 70,
+          "r": 69,
           "nat": "Italy",
           "dp": [
             "GK"
@@ -26620,7 +26945,7 @@
         {
           "n": "Attilio Lombardo",
           "p": "MF",
-          "r": 80,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -26720,7 +27045,7 @@
         {
           "n": "Riccardo Ferri",
           "p": "DF",
-          "r": 75,
+          "r": 76,
           "nat": "Italy",
           "dp": [
             "DF"
@@ -26730,7 +27055,7 @@
         {
           "n": "Giovanni Invernizzi",
           "p": "MF",
-          "r": 73,
+          "r": 72,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -27190,7 +27515,7 @@
         {
           "n": "Ruggiero Rizzitelli",
           "p": "FW",
-          "r": 76,
+          "r": 77,
           "nat": "Italy",
           "dp": [
             "FW"
@@ -27768,7 +28093,7 @@
         {
           "n": "Antonio Manicone",
           "p": "MF",
-          "r": 72,
+          "r": 73,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -27894,7 +28219,7 @@
         {
           "n": "Davide Balleri",
           "p": "DF",
-          "r": 72,
+          "r": 73,
           "nat": "Italy",
           "dp": [
             "RB"
@@ -27974,7 +28299,7 @@
         {
           "n": "Daniele Zoratto",
           "p": "MF",
-          "r": 68,
+          "r": 69,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -28070,7 +28395,7 @@
         {
           "n": "Luigi Di Biagio",
           "p": "MF",
-          "r": 79,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -28170,7 +28495,7 @@
         {
           "n": "Igor Kolyvanov",
           "p": "FW",
-          "r": 76,
+          "r": 75,
           "nat": "Russia",
           "dp": [
             "FW"
@@ -28266,7 +28591,7 @@
         {
           "n": "Massimiliano Esposito",
           "p": "MF",
-          "r": 73,
+          "r": 72,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -28276,7 +28601,7 @@
         {
           "n": "Eugenio Sgarbossa",
           "p": "MF",
-          "r": 66,
+          "r": 67,
           "nat": "Italy",
           "dp": [
             "MF"
@@ -28306,7 +28631,7 @@
         {
           "n": "Michele Padovano",
           "p": "FW",
-          "r": 67,
+          "r": 68,
           "nat": "Italy",
           "dp": [
             "FW"
@@ -28326,7 +28651,7 @@
         {
           "n": "Enzo Gambaro",
           "p": "DF",
-          "r": 64,
+          "r": 65,
           "nat": "Italy",
           "dp": [
             "LB"
@@ -28346,7 +28671,7 @@
         {
           "n": "Gianfranco Parlato",
           "p": "DF",
-          "r": 63,
+          "r": 64,
           "nat": "Italy",
           "dp": [
             "DF"
@@ -28462,7 +28787,7 @@
         {
           "n": "Sergio Battistini",
           "p": "DF",
-          "r": 64,
+          "r": 66,
           "nat": "Italy",
           "dp": [
             "DF"
@@ -28482,7 +28807,7 @@
         {
           "n": "Giovanni Francini",
           "p": "DF",
-          "r": 64,
+          "r": 65,
           "nat": "Italy",
           "dp": [
             "LB"
@@ -28528,6 +28853,2697 @@
             "DF"
           ],
           "rBase": 67
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-juv-9394",
+      "club": "Juventus",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Angelo Peruzzi",
+          "p": "GK",
+          "r": 84,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 83
+        },
+        {
+          "n": "Michelangelo Rampulla",
+          "p": "GK",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Angelo Di Livio",
+          "p": "MF",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Moreno Torricelli",
+          "p": "DF",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Antonio Conte",
+          "p": "MF",
+          "r": 80,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Roberto Baggio",
+          "p": "FW",
+          "r": 90,
+          "nat": "Italy",
+          "dp": [
+            "SS",
+            "AM"
+          ],
+          "rBase": 91
+        },
+        {
+          "n": "Andreas Möller",
+          "p": "MF",
+          "r": 84,
+          "nat": "Germany",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 85
+        },
+        {
+          "n": "Sergio Porrini",
+          "p": "DF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Jürgen Kohler",
+          "p": "DF",
+          "r": 80,
+          "nat": "Germany",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Andrea Fortunato",
+          "p": "DF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Fabrizio Ravanelli",
+          "p": "FW",
+          "r": 83,
+          "nat": "Italy",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 83
+        },
+        {
+          "n": "Giancarlo Marocchi",
+          "p": "MF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Dino Baggio",
+          "p": "MF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Júlio César",
+          "p": "DF",
+          "r": 75,
+          "nat": "Brazil",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Massimo Carrera",
+          "p": "DF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Gianluca Vialli",
+          "p": "FW",
+          "r": 87,
+          "nat": "Italy",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 86
+        }
+      ],
+      "role": "roster",
+      "achievements": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94",
+          "stage": "QF"
+        }
+      ],
+      "euro": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94"
+        }
+      ]
+    },
+    {
+      "id": "ita-samp-9394",
+      "club": "Sampdoria",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#0057B8",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Gianluca Pagliuca",
+          "p": "GK",
+          "r": 83,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 83
+        },
+        {
+          "n": "Giulio Nuciari",
+          "p": "GK",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Attilio Lombardo",
+          "p": "MF",
+          "r": 80,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Pietro Vierchowod",
+          "p": "DF",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Alberico Evani",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Ruud Gullit",
+          "p": "MF",
+          "r": 84,
+          "nat": "Netherlands",
+          "dp": [
+            "AM"
+          ],
+          "rBase": 84
+        },
+        {
+          "n": "Roberto Mancini",
+          "p": "FW",
+          "r": 85,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 85
+        },
+        {
+          "n": "David Platt",
+          "p": "MF",
+          "r": 81,
+          "nat": "England",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 81
+        },
+        {
+          "n": "Moreno Mannini",
+          "p": "DF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Michele Serena",
+          "p": "DF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Stefano Sacchetti",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Vladimir Jugović",
+          "p": "MF",
+          "r": 81,
+          "nat": "Serbia",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 81
+        },
+        {
+          "n": "Marco Rossi",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Giovanni Invernizzi",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Fausto Salsano",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Mauro Bertarelli",
+          "p": "FW",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 72
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-lazio-9394",
+      "club": "Lazio",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#8ED6FF",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Luca Marchegiani",
+          "p": "GK",
+          "r": 82,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 82
+        },
+        {
+          "n": "Fernando Orsi",
+          "p": "GK",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Aron Winter",
+          "p": "MF",
+          "r": 80,
+          "nat": "Netherlands",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Roberto Bacci",
+          "p": "DF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Roberto Cravero",
+          "p": "DF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Roberto Di Matteo",
+          "p": "MF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Diego Fuser",
+          "p": "MF",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Giuseppe Signori",
+          "p": "FW",
+          "r": 86,
+          "nat": "Italy",
+          "dp": [
+            "CF",
+            "SS"
+          ],
+          "rBase": 86
+        },
+        {
+          "n": "Paolo Negro",
+          "p": "DF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Mauro Bonomi",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Giuseppe Favalli",
+          "p": "DF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Pierluigi Casiraghi",
+          "p": "FW",
+          "r": 81,
+          "nat": "Italy",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 81
+        },
+        {
+          "n": "Alen Bokšić",
+          "p": "FW",
+          "r": 81,
+          "nat": "Croatia",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Fabrizio Di Mauro",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Paul Gascoigne",
+          "p": "MF",
+          "r": 82,
+          "nat": "England",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 82
+        },
+        {
+          "n": "Luca Luzardi",
+          "p": "DF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 73
+        }
+      ],
+      "role": "roster",
+      "achievements": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94",
+          "stage": "MAIN"
+        }
+      ],
+      "euro": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94"
+        }
+      ]
+    },
+    {
+      "id": "ita-nap-9394",
+      "club": "Napoli",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#12A0D7",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Giuseppe Taglialatela",
+          "p": "GK",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Raffaele Di Fusco",
+          "p": "GK",
+          "r": 66,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 66
+        },
+        {
+          "n": "Enzo Gambaro",
+          "p": "DF",
+          "r": 66,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Roberto Bordin",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Fabio Pecchia",
+          "p": "MF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Giovanni Bia",
+          "p": "DF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Ciro Ferrara",
+          "p": "DF",
+          "r": 82,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 81
+        },
+        {
+          "n": "Daniel Fonseca",
+          "p": "FW",
+          "r": 81,
+          "nat": "Uruguay",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 81
+        },
+        {
+          "n": "Fabio Cannavaro",
+          "p": "DF",
+          "r": 81,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Paolo Di Canio",
+          "p": "FW",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Renato Buso",
+          "p": "FW",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Jonas Thern",
+          "p": "MF",
+          "r": 79,
+          "nat": "Sweden",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Giovanni Francini",
+          "p": "DF",
+          "r": 65,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 66
+        },
+        {
+          "n": "Giancarlo Corradini",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Eugenio Corini",
+          "p": "MF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Roberto Policano",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-roma-9394",
+      "club": "AS Roma",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#7A1E1E",
+        "#F0B323"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Fabrizio Lorieri",
+          "p": "GK",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Giovanni Cervone",
+          "p": "GK",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Amedeo Carboni",
+          "p": "DF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Thomas Häßler",
+          "p": "MF",
+          "r": 82,
+          "nat": "Germany",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 82
+        },
+        {
+          "n": "Abel Balbo",
+          "p": "FW",
+          "r": 80,
+          "nat": "Argentina",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Marco Lanna",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Giuseppe Giannini",
+          "p": "MF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Massimiliano Cappioli",
+          "p": "MF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Siniša Mihajlović",
+          "p": "DF",
+          "r": 79,
+          "nat": "Serbia",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Giovanni Piacentini",
+          "p": "MF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Luigi Garzya",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Gianluca Festa",
+          "p": "DF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Ruggiero Rizzitelli",
+          "p": "FW",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Walter Bonacina",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Aldair",
+          "p": "DF",
+          "r": 80,
+          "nat": "Brazil",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Antonio Comi",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-tor-9394",
+      "club": "Torino",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#7A263A",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Giovanni Galli",
+          "p": "GK",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Luca Pastine",
+          "p": "GK",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Giorgio Venturin",
+          "p": "MF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Andrea Silenzi",
+          "p": "FW",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Daniele Fortunato",
+          "p": "MF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Enrico Annoni",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Luca Fusi",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Robert Jarni",
+          "p": "DF",
+          "r": 72,
+          "nat": "Croatia",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Angelo Gregucci",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Roberto Mussi",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Benito Carbone",
+          "p": "FW",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "SS",
+            "AM"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Raffaele Sergio",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Enzo Francescoli",
+          "p": "MF",
+          "r": 82,
+          "nat": "Uruguay",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 82
+        },
+        {
+          "n": "Gianluca Sordo",
+          "p": "MF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Sandro Cois",
+          "p": "MF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Marco Sinigaglia",
+          "p": "MF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        }
+      ],
+      "role": "roster",
+      "achievements": [
+        {
+          "comp": "CWC",
+          "season": "1993-94",
+          "stage": "QF"
+        }
+      ],
+      "euro": [
+        {
+          "comp": "CWC",
+          "season": "1993-94"
+        }
+      ]
+    },
+    {
+      "id": "ita-fog-9394",
+      "club": "Foggia",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#D71920",
+        "#171717"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Francesco Mancini",
+          "p": "GK",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Mauro Bacchin",
+          "p": "GK",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Pier Luigi Nicoli",
+          "p": "DF",
+          "r": 72,
+          "nat": "Switzerland",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "José Chamot",
+          "p": "DF",
+          "r": 75,
+          "nat": "Argentina",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Giovanni Stroppa",
+          "p": "MF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Pierpaolo Bresciani",
+          "p": "FW",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Bryan Roy",
+          "p": "FW",
+          "r": 79,
+          "nat": "Netherlands",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 79
+        },
+        {
+          "n": "Luigi Di Biagio",
+          "p": "MF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "David Bianchini",
+          "p": "DF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Igor Kolyvanov",
+          "p": "FW",
+          "r": 75,
+          "nat": "Russia",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Andrea Seno",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Giordano Caini",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Massimiliano Cappellini",
+          "p": "FW",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Nicolò Sciacca",
+          "p": "MF",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Giuseppe Di Bari",
+          "p": "DF",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Pasquale De Vincenzo",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-cre-9394",
+      "club": "Cremonese",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#CC0000",
+        "#FFD700"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Luigi Turci",
+          "p": "GK",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Alessandro Mannini",
+          "p": "GK",
+          "r": 65,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 65
+        },
+        {
+          "n": "Marco Giandebiaggi",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Riccardo Maspero",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Luigi Gualco",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Alessandro Pedroni",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Corrado Verdelli",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Andrea Tentoni",
+          "p": "FW",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Francesco Colonnese",
+          "p": "DF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Gustavo Dezotti",
+          "p": "FW",
+          "r": 74,
+          "nat": "Argentina",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Eligio Nicolini",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Gianni Cristiani",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Stefano De Agostini",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Davide Lucarelli",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Matjaž Florijančič",
+          "p": "FW",
+          "r": 67,
+          "nat": "Slovenia",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Alfredo Bassani",
+          "p": "DF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 67
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-gen-9394",
+      "club": "Genoa",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#B3132B",
+        "#17284D"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Stefano Tacconi",
+          "p": "GK",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Gianluca Berti",
+          "p": "GK",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Gennaro Ruotolo",
+          "p": "DF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Mario Bortolazzi",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Vincenzo Torrente",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Gianluca Signorini",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Tomáš Skuhravý",
+          "p": "FW",
+          "r": 78,
+          "nat": "Czech Republic",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Nicola Caricola",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Fabio Galante",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Dan Petrescu",
+          "p": "MF",
+          "r": 72,
+          "nat": "Romania",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Roberto Onorati",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Roberto Lorenzini",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "John van 't Schip",
+          "p": "MF",
+          "r": 71,
+          "nat": "Netherlands",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Luca Cavallo",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Marco Nappi",
+          "p": "FW",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Marciano Vink",
+          "p": "MF",
+          "r": 69,
+          "nat": "Netherlands",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-cagliari-9394",
+      "club": "Cagliari",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#D71920",
+        "#003DA5"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Valerio Fiori",
+          "p": "GK",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Nicola Di Bitonto",
+          "p": "GK",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Aldo Firicano",
+          "p": "DF",
+          "r": 78,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Vittorio Pusceddu",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Julio Dely Valdés",
+          "p": "FW",
+          "r": 76,
+          "nat": "Panama",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Gianfranco Matteoli",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Luís Oliveira",
+          "p": "FW",
+          "r": 76,
+          "nat": "Belgium",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "José Herrera",
+          "p": "MF",
+          "r": 73,
+          "nat": "Uruguay",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Marco Sanna",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Matteo Villa",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Francesco Moriero",
+          "p": "MF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Nicolò Napoli",
+          "p": "DF",
+          "r": 75,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Pier Paolo Bisoli",
+          "p": "MF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Dario Marcolin",
+          "p": "MF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Massimiliano Allegri",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Francesco Bellucci",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 69
+        }
+      ],
+      "role": "roster",
+      "achievements": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94",
+          "stage": "SF"
+        }
+      ],
+      "euro": [
+        {
+          "comp": "UEFA",
+          "season": "1993-94"
+        }
+      ]
+    },
+    {
+      "id": "ita-reg-9394",
+      "club": "Reggiana",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#8A1538",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Cláudio Taffarel",
+          "p": "GK",
+          "r": 80,
+          "nat": "Brazil",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Andrea Sardini",
+          "p": "GK",
+          "r": 63,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 63
+        },
+        {
+          "n": "Eugenio Sgarbossa",
+          "p": "MF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Giuseppe Scienza",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Michele Zanutta",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Dario Morello",
+          "p": "FW",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Luigi De Agostini",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Michele Padovano",
+          "p": "FW",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Massimiliano Esposito",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Giuseppe Accardi",
+          "p": "DF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Gianfranco Parlato",
+          "p": "DF",
+          "r": 64,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 65
+        },
+        {
+          "n": "Gianluca Cherubini",
+          "p": "DF",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Stefano Torrisi",
+          "p": "DF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Mauro Picasso",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Christian Lantignotti",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Dorin Mateuț",
+          "p": "MF",
+          "r": 70,
+          "nat": "Romania",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-pia-9394",
+      "club": "Piacenza",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#D40000",
+        "#FFFFFF"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Massimo Taibi",
+          "p": "GK",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Rino Gandini",
+          "p": "GK",
+          "r": 65,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 65
+        },
+        {
+          "n": "Francesco Turrini",
+          "p": "MF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Cleto Polonia",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Giampiero Piovani",
+          "p": "FW",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Settimio Lucci",
+          "p": "DF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Stefano Maccoppi",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Pasquale Suppa",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Daniele Moretti",
+          "p": "MF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Giorgio Papais",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Marco Ferrante",
+          "p": "FW",
+          "r": 79,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Antonio Carannante",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Agostino Iacobelli",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Roberto Chiti",
+          "p": "DF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Massimo Brioschi",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Antonio De Vitis",
+          "p": "FW",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 69
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-udi-9394",
+      "club": "Udinese",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#FFFFFF",
+        "#1D1D1B"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Graziano Battistini",
+          "p": "GK",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Massimiliano Caniato",
+          "p": "GK",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Stefano Desideri",
+          "p": "MF",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Alessandro Calori",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Francesco Statuto",
+          "p": "MF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Marek Koźmiński",
+          "p": "DF",
+          "r": 71,
+          "nat": "Poland",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Marco Branca",
+          "p": "FW",
+          "r": 77,
+          "nat": "Italy",
+          "dp": [
+            "CF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Fabio Rossitto",
+          "p": "MF",
+          "r": 73,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Stefano Pellegrini",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Fausto Pizzi",
+          "p": "MF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Thomas Helveg",
+          "p": "DF",
+          "r": 78,
+          "nat": "Denmark",
+          "dp": [
+            "RB"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Valerio Bertotto",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 74
+        },
+        {
+          "n": "Roberto Sensini",
+          "p": "DF",
+          "r": 78,
+          "nat": "Argentina",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 77
+        },
+        {
+          "n": "Stefano Rossini",
+          "p": "DF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Vincenzo Montalbano",
+          "p": "DF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Michele Gelsi",
+          "p": "MF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 67
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-ata-9394",
+      "club": "Atalanta",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#0057B8",
+        "#000000"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Fabrizio Ferron",
+          "p": "GK",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Davide Pinato",
+          "p": "GK",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Paolo Montero",
+          "p": "DF",
+          "r": 78,
+          "nat": "Uruguay",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Oscar Magoni",
+          "p": "MF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Simone Pavan",
+          "p": "DF",
+          "r": 71,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Giuseppe Minaudo",
+          "p": "MF",
+          "r": 69,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 69
+        },
+        {
+          "n": "Maurizio Ganz",
+          "p": "FW",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Roberto Rambaudi",
+          "p": "FW",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Mauro Valentini",
+          "p": "DF",
+          "r": 74,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Pierluigi Orlandini",
+          "p": "MF",
+          "r": 70,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 70
+        },
+        {
+          "n": "Alemão",
+          "p": "MF",
+          "r": 67,
+          "nat": "Brazil",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Franck Sauzée",
+          "p": "MF",
+          "r": 77,
+          "nat": "France",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 76
+        },
+        {
+          "n": "Luciano De Paola",
+          "p": "MF",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Cristiano Scapolo",
+          "p": "MF",
+          "r": 72,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 71
+        },
+        {
+          "n": "Andrea Poggi",
+          "p": "DF",
+          "r": 66,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 66
+        },
+        {
+          "n": "Maurizio Codispoti",
+          "p": "DF",
+          "r": 66,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 66
+        }
+      ],
+      "role": "roster",
+      "achievements": []
+    },
+    {
+      "id": "ita-lec-9394",
+      "club": "Lecce",
+      "country": "Italy",
+      "league": "ITA",
+      "season": "1993-94",
+      "kit": [
+        "#D71920",
+        "#FFD100"
+      ],
+      "crest": null,
+      "players": [
+        {
+          "n": "Giuseppe Gatta",
+          "p": "GK",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Davide Torchia",
+          "p": "GK",
+          "r": 62,
+          "nat": "Italy",
+          "dp": [
+            "GK"
+          ],
+          "rBase": 62
+        },
+        {
+          "n": "Rosario Biondo",
+          "p": "DF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Gerson",
+          "p": "MF",
+          "r": 72,
+          "nat": "Brazil",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 72
+        },
+        {
+          "n": "Giampaolo Ceramicola",
+          "p": "DF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Egidio Notaristefano",
+          "p": "MF",
+          "r": 67,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 67
+        },
+        {
+          "n": "Pasquale Padalino",
+          "p": "DF",
+          "r": 76,
+          "nat": "Italy",
+          "dp": [
+            "CB"
+          ],
+          "rBase": 75
+        },
+        {
+          "n": "Valerio Gazzani",
+          "p": "MF",
+          "r": 66,
+          "nat": "France",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 66
+        },
+        {
+          "n": "Paolo Baldieri",
+          "p": "FW",
+          "r": 68,
+          "nat": "Italy",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 68
+        },
+        {
+          "n": "Stefano Melchiori",
+          "p": "MF",
+          "r": 66,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 66
+        },
+        {
+          "n": "Stefano Trinchera",
+          "p": "DF",
+          "r": 65,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 65
+        },
+        {
+          "n": "Orazio Russo",
+          "p": "MF",
+          "r": 65,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 65
+        },
+        {
+          "n": "Kwame Ayew",
+          "p": "FW",
+          "r": 64,
+          "nat": "Ghana",
+          "dp": [
+            "FW"
+          ],
+          "rBase": 64
+        },
+        {
+          "n": "Simone Altobelli",
+          "p": "DF",
+          "r": 63,
+          "nat": "Italy",
+          "dp": [
+            "DF"
+          ],
+          "rBase": 63
+        },
+        {
+          "n": "Rufo Emiliano Verga",
+          "p": "MF",
+          "r": 63,
+          "nat": "Italy",
+          "dp": [
+            "MF"
+          ],
+          "rBase": 63
+        },
+        {
+          "n": "Stefano Carobbi",
+          "p": "DF",
+          "r": 62,
+          "nat": "Italy",
+          "dp": [
+            "LB"
+          ],
+          "rBase": 62
         }
       ],
       "role": "roster",

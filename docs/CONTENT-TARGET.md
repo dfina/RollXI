@@ -422,8 +422,8 @@ These are covered by the validation/regression scripts invoked by
 The machine-readable priority order in `coverage-target.json` is authoritative.
 Run `npm run coverage:next` to identify the next edition from live data.
 The Conference League roster target is complete. Verified Serie A coverage
-spans 1994-95 through 1999-00 and 2020-21 through 2025-26. The next
-backward expansion from the 1999-00 anchor is 1993-94.
+spans 1993-94 through 1999-00 and 2020-21 through 2025-26. The next
+backward expansion from the 1999-00 anchor is 1992-93.
 
 Do not skip to a lower-priority scope merely because its existing breadth
 report looks closer to 100%; breadth without expected roster counts is not
