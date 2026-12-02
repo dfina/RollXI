@@ -1117,3 +1117,34 @@ Campaign scorer-pool, position-compatibility and coverage-production self-tests 
 Serie A measured coverage is now 90/90 across five researched 18-club editions (1995-96 through 1999-00);
 `npm run coverage:next` advances to Serie A 1994-95;
 `npm run build` completes successfully with Vite 5.4.21.
+
+## Roll XI Serie A 1994–95 coverage expansion
+
+2 December 2026
+
+The [RSSSF final table](https://www.rsssf.org/tablesi/ital95.html) confirms
+an 18-club field. [BDFutbol's season index](https://www.bdfutbol.com/en/t/tita1994-95.html)
+links to each club's season squad and league appearances. The 17 newly playable
+squads use the two goalkeepers and 14 outfield players with the most league
+minutes. Appearances break ties between outfield players. Luca Mondini (Inter)
+and Giulio Nuciari (Sampdoria) had zero league minutes and were the most
+frequently named reserve goalkeepers at their clubs, with 34 and 32 call-ups,
+respectively. AC Milan keeps its existing 18-player squad.
+
+Juventus and Parma keep their canonical IDs and their [UEFA Cup finalist
+records](https://www.uefa.com/uefaeuropaleague/news/0132-0e6a14928ffb-eec446e0ed4c-1000--1994-95-baggio-gives-parma-lift-off/).
+The [UEFA Champions League record](https://www.uefa.com/uefachampionsleague/history/seasons/1994/clubs/)
+confirms Ajax as winner and AC Milan as runner-up. Both records now carry the
+UCL code. The [RSSSF European results](https://rsssf.org/ec/ec199495.html)
+also support Sampdoria's Cup Winners' Cup semi-final and the UEFA Cup entries
+for Lazio, Napoli, and Inter.
+
+Initial gameplay ratings blend league performance and player participation with
+nearby Roll XI player ratings where an identity matches. Individual adjustments
+account for established quality where a minutes-led estimate is misleading.
+The career-tier-v4 recalibration incorporates the new records. Positions remain
+broad where the available season evidence supports only a broad role.
+
+The 18-club target takes measured Serie A coverage to 108 playable rosters
+across six consecutive complete seasons, from 1994–95 through 1999–00.
+The next season in the coverage report is 1993–94.

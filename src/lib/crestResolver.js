@@ -213,6 +213,7 @@ export const CREST_PAGE_OVERRIDES = {
   "empoli": "Empoli FC",
   "ferencvaros": "Ferencvárosi TC",
   "fiorentina": "ACF Fiorentina",
+  "foggia": "Calcio Foggia 1920",
   "frosinone": "Frosinone Calcio",
   "genoa": "Genoa CFC",
   "guingamp": "En Avant Guingamp",

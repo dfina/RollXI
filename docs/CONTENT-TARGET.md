@@ -420,12 +420,9 @@ These are covered by the validation/regression scripts invoked by
 ## 10. Priority order
 
 The machine-readable priority order in `coverage-target.json` is authoritative.
-At the current state the next measured task is:
-
-1. Conference League 2024-25
-2. then the remaining Conference League editions newest to oldest
-3. then the other scopes according to their declared priority and researched
-   completeness targets
+Run `npm run coverage:next` to identify the next edition from live data.
+The Conference League roster target is complete. The current Serie A run
+covers 1994-95 through 1999-00, so the next edition is 1993-94.
 
 Do not skip to a lower-priority scope merely because its existing breadth
 report looks closer to 100%; breadth without expected roster counts is not
