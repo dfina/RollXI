@@ -169,21 +169,32 @@ The release house standard is **16 players** where source coverage supports it,
 with at least one goalkeeper. The validator keeps an 11-player hard minimum for
 historical compatibility but rebuilt/new release content should target 16.
 
-Ratings use the repository-wide `absolute-v3` model and remain within 62-97.
-There is no pack/cycle target mean. Weak/minnow squads may legitimately average in
-the high 60s or low 70s, while elite squads may average above 80. Player ratings
-must also be meaningfully distributed within every playable roster: for rosters of
-12+ players the validator requires a range of at least 6 points, standard
-deviation of at least 2, at least 5 distinct rating values, and no single exact
-rating may account for more than 40% of the roster. A squad averaging below 75
-must also contain at least one sub-70 player. These are hard repository gates,
-not expansion-only heuristics.
-Ratings are gameplay calibration, not claims of an external numerical rating.
+Playable roster ratings use `career-tier-v4` on a 62–97 scale. The input
+`rBase` preserves the prior editorial season rating. For new players, the first
+recalibration takes that input from `r`. After putting finalists on the same
+competition scale, the model gives nearby records of the same player up to 30%
+weight, with a maximum adjustment of three points. It matches by name,
+nationality, and broad position, and uses seasons within six years. A player
+with no match keeps their season estimate, subject to squad calibration.
 
-When rebuilding legacy content, preserve the existing player hierarchy where it
-contains useful information, but do not preserve an inflated absolute floor merely
-for continuity. `npm run ratings:recalibrate` applies the one-time v3 migration and
-`npm run ratings:check` verifies that all playable rosters remain compliant.
+The bands apply to full-roster averages. Individual ratings can overlap.
+
+| Competition | Winners | Runners-up |
+| --- | ---: | ---: |
+| European Cup and Champions League | 83–86 | 82–85 |
+| UEFA Cup, Europa League, and Cup Winners' Cup | 79–82 | 78–81 |
+| Conference League | 75–77 | 75–77 |
+
+These are gameplay estimates. Non-finalist squads have no competition band.
+Tournament-only opponents without player rosters use their existing team
+ratings. For rosters of 12 or more, ratings must span at least six points, have
+a standard deviation of at least two, and use at least five distinct values.
+At most 40% of a roster may share one rating. A squad averaging below 75
+must contain at least one sub-70 player.
+
+Run `npm run ratings:recalibrate` after changing ratings or adding rosters.
+Update `rBase` to revise an existing player's editorial season estimate.
+`npm run ratings:check` verifies that the generated ratings are current.
 
 Detailed positions should be as historically faithful as evidence supports.
 Do not broaden a player's stored `dp` merely to make a formation work. Gameplay

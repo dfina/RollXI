@@ -22,7 +22,7 @@ const CANONICAL_COMPS = new Set(["EC", "UCL", "CWC", "FAIRS", "UEFA", "UEL", "CO
 const CANONICAL_STAGES = new Set(["W", "RU", "SF", "QF", "R16", "GROUP", "MAIN"]);
 const DEPRECATED_ALIAS = { UECL: "CONFL", INT: "ITC" };
 const DEAD_FIELDS = ["decoys", "tier", "conf", "honour"];
-const RATING_MODEL = "absolute-v3";
+const RATING_MODEL = "career-tier-v4";
 
 const CLUB_NAME_ALIASES = new Map([
   ["Olympique Marseille", "Marseille"],

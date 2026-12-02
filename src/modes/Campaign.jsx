@@ -556,6 +556,7 @@ function LeagueDoneScreen({ camp, onUpdate, onReset }) {
         <p className="tele dim" style={{ fontSize: 12, margin: 0 }}>{me.pts} pts · {me.gf}-{me.ga}</p>
         <p className="chalk" style={{ fontSize: 14, fontWeight: 700, margin: "10px 0 0" }}>{fate}</p>
       </div>
+      {!advances && <CampaignSummary camp={camp} />}
       {advances ? (
         <button className="btn" style={{ width: "100%", padding: 14, fontSize: 15, marginTop: 12 }} onClick={toKnockout}>
           Into the knockouts →
@@ -691,6 +692,8 @@ function KnockoutScreen({ data, camp, onUpdate, onReset }) {
 
       {/* Your tie gets the spotlight card with leg controls */}
       {myTie && <SpotlightTie tieObj={myTie} you={you} onPlayLeg={playLegOf} onResolve={resolveTie} />}
+
+      {myTie?.done && myTie.winnerId !== "__you" && <CampaignSummary camp={camp} />}
 
       {/* The rest of the bracket: sim instantly */}
       <OtherTies ties={ties.filter((t) => !(t.home.isYou || t.away.isYou))} you={you} squadById={data.squadById} onUpdate={(updated) => {
@@ -858,13 +861,41 @@ function TeamBadge({ ref2 }) {
   );
 }
 
+function CampaignSummary({ camp }) {
+  const topScorers = topCampaignScorers(camp);
+  return (
+    <div className="card" style={{ padding: "12px 14px", marginTop: 12, borderTop: "3px solid var(--amber)" }}>
+      <p className="tele amber" style={{ fontSize: 10, letterSpacing: 1.6, margin: "0 0 8px", fontWeight: 800 }}>YOUR XI · {camp.formation}</p>
+      <ul aria-label="Starting line-up" style={{ listStyle: "none", padding: 0, margin: 0 }}>
+        {camp.xi.filter((slot) => slot.name).map((slot, i) => (
+          <li key={i} style={{ display: "grid", gridTemplateColumns: "42px minmax(0,1fr) auto", gap: 8, alignItems: "baseline", padding: "4px 0" }}>
+            <span className="tele dim" style={{ fontSize: 11 }}>{slot.label}</span>
+            <span className="chalk" style={{ fontSize: 13, fontWeight: 700 }}>{slot.name}</span>
+            <span className="tele" style={{ fontSize: 12 }}>{slot.rating}</span>
+          </li>
+        ))}
+      </ul>
+      <hr className="rule" />
+      <p className="tele amber" style={{ fontSize: 10, letterSpacing: 1.6, margin: "0 0 8px", fontWeight: 800 }}>TOP SCORERS</p>
+      {topScorers.length > 0 ? topScorers.map((row, i) => (
+        <div key={row.name} style={{ display: "grid", gridTemplateColumns: "24px minmax(0,1fr) auto", gap: 8, alignItems: "center", padding: "4px 0" }}>
+          <span className="tele dim" style={{ fontSize: 11, fontWeight: 800 }}>{i + 1}</span>
+          <span className="chalk" style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: 13, fontWeight: 700 }}>{row.name}</span>
+          <span className="tele" style={{ fontSize: 12, fontWeight: 800 }}>{row.goals} {row.goals === 1 ? "goal" : "goals"}</span>
+        </div>
+      )) : (
+        <p className="tele dim" style={{ fontSize: 12, margin: 0 }}>No goals scored by Your XI.</p>
+      )}
+    </div>
+  );
+}
+
 /* ---------------- champion ---------------- */
 function ChampionScreen({ camp, onReset }) {
   const champId = camp.championId;
   const youWon = champId === "__you";
   const fin = camp.finalResult;
   const champ = fin ? (fin.winnerId === fin.aId ? camp.finalists[0] : camp.finalists[1]) : null;
-  const topScorers = topCampaignScorers(camp);
   const [shareMsg, setShareMsg] = useState(null);
   async function doShareCampaign() {
     const champName = champ ? champ.club : null;
@@ -891,18 +922,7 @@ function ChampionScreen({ camp, onReset }) {
         </p>
       </div>
 
-      <div className="card" style={{ padding: "12px 14px", marginTop: 12, borderTop: "3px solid var(--amber)" }}>
-        <p className="tele amber" style={{ fontSize: 10, letterSpacing: 1.6, margin: "0 0 8px", fontWeight: 800 }}>YOUR XI · TOP SCORERS</p>
-        {topScorers.length > 0 ? topScorers.map((row, i) => (
-          <div key={row.name} style={{ display: "grid", gridTemplateColumns: "24px minmax(0,1fr) auto", gap: 8, alignItems: "center", padding: "4px 0" }}>
-            <span className="tele dim" style={{ fontSize: 11, fontWeight: 800 }}>{i + 1}</span>
-            <span className="chalk" style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: 13, fontWeight: 700 }}>{row.name}</span>
-            <span className="tele" style={{ fontSize: 12, fontWeight: 800 }}>{row.goals} {row.goals === 1 ? "goal" : "goals"}</span>
-          </div>
-        )) : (
-          <p className="tele dim" style={{ fontSize: 12, margin: 0 }}>No goals scored by Your XI.</p>
-        )}
-      </div>
+      <CampaignSummary camp={camp} />
 
       <button className="btn" style={{ width: "100%", padding: 13, fontSize: 14, marginTop: 12, display: "flex", justifyContent: "center", alignItems: "center", gap: 8 }} onClick={doShareCampaign}>
         <Share2 size={15} /> {shareMsg || "Share result"}

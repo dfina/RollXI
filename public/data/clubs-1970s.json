@@ -5,7 +5,7 @@
     "seasonStartYearFrom": 1970,
     "seasonStartYearTo": 1979,
     "note": "Canonical decade shard. Club-season records are stored exactly once, by season start year. Historical build provenance and evidence notes are consolidated in docs/COVERAGE-AUDIT.md.",
-    "ratingModel": "absolute-v3"
+    "ratingModel": "career-tier-v4"
   },
   "squads": [
     {
@@ -27,7 +27,8 @@
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Hans Galjé",
@@ -36,7 +37,8 @@
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Frank Arnesen",
@@ -46,7 +48,8 @@
           "dp": [
             "AM",
             "RM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Ruud Krol",
@@ -56,7 +59,8 @@
           "dp": [
             "CB",
             "LB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Wim Suurbier",
@@ -65,7 +69,8 @@
           "nat": "Netherlands",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Ronald Spelbos",
@@ -74,7 +79,8 @@
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Søren Lerby",
@@ -83,7 +89,8 @@
           "nat": "Denmark",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Jan Everse",
@@ -92,7 +99,8 @@
           "nat": "Netherlands",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Tscheu La Ling",
@@ -101,7 +109,8 @@
           "nat": "Netherlands",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Simon Tahamata",
@@ -110,7 +119,8 @@
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Wim Kieft",
@@ -119,7 +129,8 @@
           "nat": "Netherlands",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Dick Schoenaker",
@@ -129,7 +140,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Frank Rijkaard",
@@ -139,16 +151,18 @@
           "dp": [
             "DM",
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Henning Jensen",
           "p": "FW",
-          "r": 77,
+          "r": 79,
           "nat": "Denmark",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Ray Clarke",
@@ -157,7 +171,8 @@
           "nat": "England",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Michel Valke",
@@ -166,7 +181,8 @@
           "nat": "Netherlands",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -277,123 +293,136 @@
         {
           "n": "Rudi Kargus",
           "p": "GK",
-          "r": 77,
+          "r": 84,
           "nat": "West Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Manfred Kaltz",
           "p": "DF",
-          "r": 81,
+          "r": 89,
           "nat": "West Germany",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Peter Nogly",
           "p": "DF",
-          "r": 73,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Ivan Buljan",
           "p": "DF",
-          "r": 78,
+          "r": 85,
           "nat": "Yugoslavia",
           "dp": [
             "CB",
             "SW"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Ditmar Jakobs",
           "p": "DF",
-          "r": 76,
+          "r": 84,
           "nat": "West Germany",
           "dp": [
             "LB",
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Holger Hieronymus",
           "p": "MF",
-          "r": 74,
+          "r": 81,
           "nat": "West Germany",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Felix Magath",
           "p": "MF",
-          "r": 80,
+          "r": 88,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Caspar Memering",
           "p": "MF",
-          "r": 70,
+          "r": 78,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Jimmy Hartwig",
           "p": "MF",
-          "r": 73,
+          "r": 81,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Kevin Keegan",
           "p": "FW",
-          "r": 84,
+          "r": 92,
           "nat": "England",
           "dp": [
             "FW",
             "AM"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Willi Reimann",
           "p": "FW",
-          "r": 73,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Jürgen Milewski",
           "p": "FW",
-          "r": 72,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Horst Hrubesch",
           "p": "FW",
-          "r": 80,
+          "r": 88,
           "nat": "West Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         }
       ],
       "euro": [
@@ -426,129 +455,143 @@
         {
           "n": "Peter Shilton",
           "p": "GK",
-          "r": 86,
+          "r": 94,
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 86
         },
         {
           "n": "Chris Woods",
           "p": "GK",
-          "r": 71,
+          "r": 79,
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Viv Anderson",
           "p": "DF",
-          "r": 79,
+          "r": 87,
           "nat": "England",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Larry Lloyd",
           "p": "DF",
-          "r": 78,
+          "r": 86,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Kenny Burns",
           "p": "DF",
-          "r": 81,
+          "r": 89,
           "nat": "Scotland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Frank Gray",
           "p": "DF",
-          "r": 75,
+          "r": 83,
           "nat": "Scotland",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Bryn Gunn",
           "p": "DF",
-          "r": 68,
+          "r": 76,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 68
         },
         {
           "n": "Ian Bowyer",
           "p": "MF",
-          "r": 75,
+          "r": 83,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "John McGovern",
           "p": "MF",
-          "r": 74,
+          "r": 82,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Gary Mills",
           "p": "MF",
-          "r": 71,
+          "r": 79,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "John Robertson",
           "p": "MF",
-          "r": 82,
+          "r": 90,
           "nat": "Scotland",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Martin O'Neill",
           "p": "MF",
-          "r": 77,
+          "r": 85,
           "nat": "Northern Ireland",
           "dp": [
             "RW",
             "AM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Garry Birtles",
           "p": "FW",
-          "r": 78,
+          "r": 86,
           "nat": "England",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "John O'Hare",
           "p": "FW",
-          "r": 71,
+          "r": 79,
           "nat": "Scotland",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 71
         }
       ],
       "euro": [
@@ -585,111 +628,123 @@
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Agustín Rodríguez",
           "p": "GK",
-          "r": 71,
+          "r": 74,
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Gregorio Benito",
           "p": "DF",
-          "r": 78,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Antonio García Navajas",
           "p": "DF",
-          "r": 74,
+          "r": 76,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "José Antonio Camacho",
           "p": "DF",
-          "r": 79,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Rafael García Cortés",
           "p": "DF",
-          "r": 74,
+          "r": 76,
           "nat": "Spain",
           "dp": [
             "LB",
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Vicente del Bosque",
           "p": "MF",
-          "r": 79,
+          "r": 81,
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Ángel de los Santos",
           "p": "MF",
-          "r": 74,
+          "r": 76,
           "nat": "Spain",
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Uli Stielike",
           "p": "MF",
-          "r": 83,
+          "r": 82,
           "nat": "Germany",
           "dp": [
             "DM",
             "CB"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Juanito",
           "p": "FW",
-          "r": 80,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "RW",
             "SS"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Santillana",
           "p": "FW",
-          "r": 82,
+          "r": 84,
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Laurie Cunningham",
           "p": "FW",
-          "r": 81,
+          "r": 83,
           "nat": "England",
           "dp": [
             "LW",
             "RW"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "García Hernández",
@@ -698,7 +753,8 @@
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Isidro",
@@ -707,17 +763,19 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Pirri",
           "p": "MF",
-          "r": 78,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "CM",
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Francisco Pineda",
@@ -726,7 +784,8 @@
           "nat": "Spain",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -789,7 +848,8 @@
           "nat": "Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Klaus Scheer",
@@ -798,7 +858,8 @@
           "nat": "Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Harald Konopka",
@@ -807,7 +868,8 @@
           "nat": "Germany",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Gerhard Strack",
@@ -816,7 +878,8 @@
           "nat": "Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Herbert Zimmermann",
@@ -826,7 +889,8 @@
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Bernd Cullmann",
@@ -836,7 +900,8 @@
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Heinz Flohe",
@@ -846,7 +911,8 @@
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Bernd Klotz",
@@ -855,16 +921,18 @@
           "nat": "Germany",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Roger Van Gool",
           "p": "FW",
-          "r": 77,
+          "r": 79,
           "nat": "Belgium",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Dieter Müller",
@@ -873,7 +941,8 @@
           "nat": "Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Rolf Pingel",
@@ -882,7 +951,8 @@
           "nat": "Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Yasuhiko Okudera",
@@ -892,7 +962,8 @@
           "dp": [
             "LM",
             "RM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Dieter Prestin",
@@ -901,7 +972,8 @@
           "nat": "Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Wolfgang Glock",
@@ -910,7 +982,8 @@
           "nat": "Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Bernd Schuster",
@@ -920,7 +993,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Dieter Heinrichs",
@@ -929,7 +1003,8 @@
           "nat": "Germany",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -966,7 +1041,8 @@
           "nat": "Austria",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Robert Sara",
@@ -976,7 +1052,8 @@
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Erich Obermayer",
@@ -985,7 +1062,8 @@
           "nat": "Austria",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Josef Hickersberger",
@@ -995,7 +1073,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Heinrich Strasser",
@@ -1004,7 +1083,8 @@
           "nat": "Austria",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Felix Gasselich",
@@ -1014,7 +1094,8 @@
           "dp": [
             "AM",
             "RM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Herbert Prohaska",
@@ -1024,7 +1105,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Thomas Parits",
@@ -1033,7 +1115,8 @@
           "nat": "Austria",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Walter Schachner",
@@ -1043,7 +1126,8 @@
           "dp": [
             "CF",
             "RW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Johann Pirkner",
@@ -1052,7 +1136,8 @@
           "nat": "Austria",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Wilhelm Kreuz",
@@ -1062,7 +1147,8 @@
           "dp": [
             "LM",
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Robert Daxbacher",
@@ -1071,7 +1157,8 @@
           "nat": "Austria",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Gerhard Steinkogler",
@@ -1080,7 +1167,8 @@
           "nat": "Austria",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Franz Wohlfahrt",
@@ -1089,7 +1177,8 @@
           "nat": "Austria",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Ernst Baumeister",
@@ -1098,7 +1187,8 @@
           "nat": "Austria",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Karl Daxbacher",
@@ -1107,7 +1197,8 @@
           "nat": "Austria",
           "dp": [
             "DM"
-          ]
+          ],
+          "rBase": 73
         }
       ],
       "euro": [
@@ -1218,152 +1309,168 @@
         {
           "n": "Jan Möller",
           "p": "GK",
-          "r": 75,
+          "r": 85,
           "nat": "Sweden",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Roland Andersson",
           "p": "DF",
-          "r": 72,
+          "r": 82,
           "nat": "Sweden",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Ingemar Erlandsson",
           "p": "DF",
-          "r": 71,
+          "r": 81,
           "nat": "Sweden",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Staffan Tapper",
           "p": "MF",
-          "r": 76,
+          "r": 86,
           "nat": "Sweden",
           "dp": [
             "DM",
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Magnus Andersson",
           "p": "DF",
-          "r": 71,
+          "r": 81,
           "nat": "Sweden",
           "dp": [
             "CB",
             "LB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Kent Jönsson",
           "p": "DF",
-          "r": 72,
+          "r": 82,
           "nat": "Sweden",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Robert Prytz",
           "p": "MF",
-          "r": 75,
+          "r": 85,
           "nat": "Sweden",
           "dp": [
             "AM",
             "RM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Anders Ljungberg",
           "p": "MF",
-          "r": 74,
+          "r": 84,
           "nat": "Sweden",
           "dp": [
             "LW",
             "MF"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Tore Cervin",
           "p": "FW",
-          "r": 72,
+          "r": 82,
           "nat": "Sweden",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Jan-Olov Kindvall",
           "p": "MF",
-          "r": 72,
+          "r": 82,
           "nat": "Sweden",
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Tommy Hansson",
           "p": "FW",
-          "r": 71,
+          "r": 81,
           "nat": "Sweden",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Roy Andersson",
           "p": "DF",
-          "r": 75,
+          "r": 85,
           "nat": "Sweden",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Krister Kristensson",
           "p": "DF",
-          "r": 74,
+          "r": 84,
           "nat": "Sweden",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Bo Larsson",
           "p": "FW",
-          "r": 81,
+          "r": 91,
           "nat": "Sweden",
           "dp": [
             "CF",
             "AM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Claes Malmberg",
           "p": "MF",
-          "r": 69,
+          "r": 79,
           "nat": "Sweden",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Mats Arvidsson",
           "p": "MF",
-          "r": 70,
+          "r": 80,
           "nat": "Sweden",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 70
         }
       ],
       "euro": [
@@ -1396,129 +1503,143 @@
         {
           "n": "Peter Shilton",
           "p": "GK",
-          "r": 85,
+          "r": 93,
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "Chris Woods",
           "p": "GK",
-          "r": 70,
+          "r": 78,
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Viv Anderson",
           "p": "DF",
-          "r": 78,
+          "r": 86,
           "nat": "England",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Kenny Burns",
           "p": "DF",
-          "r": 80,
+          "r": 88,
           "nat": "Scotland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Larry Lloyd",
           "p": "DF",
-          "r": 78,
+          "r": 86,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Frank Clark",
           "p": "DF",
-          "r": 72,
+          "r": 80,
           "nat": "England",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Trevor Francis",
           "p": "FW",
-          "r": 82,
+          "r": 90,
           "nat": "England",
           "dp": [
             "RW",
             "FW"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Ian Bowyer",
           "p": "MF",
-          "r": 75,
+          "r": 83,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "John McGovern",
           "p": "MF",
-          "r": 74,
+          "r": 82,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "John Robertson",
           "p": "MF",
-          "r": 81,
+          "r": 89,
           "nat": "Scotland",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Tony Woodcock",
           "p": "FW",
-          "r": 78,
+          "r": 86,
           "nat": "England",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Garry Birtles",
           "p": "FW",
-          "r": 77,
+          "r": 85,
           "nat": "England",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Archie Gemmill",
           "p": "MF",
-          "r": 78,
+          "r": 84,
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "David Needham",
           "p": "DF",
-          "r": 70,
+          "r": 78,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 70
         }
       ],
       "euro": [
@@ -1659,7 +1780,8 @@
           "nat": "Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Wolfgang Kleff",
@@ -1668,7 +1790,8 @@
           "nat": "Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Berti Vogts",
@@ -1677,7 +1800,8 @@
           "nat": "Germany",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Hans Klinkhammer",
@@ -1686,7 +1810,8 @@
           "nat": "Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Hans-Jürgen Wittkamp",
@@ -1695,7 +1820,8 @@
           "nat": "Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Wilfried Hannes",
@@ -1704,7 +1830,8 @@
           "nat": "Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Rainer Bonhof",
@@ -1714,7 +1841,8 @@
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Horst Wohlers",
@@ -1723,27 +1851,30 @@
           "nat": "Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Uli Stielike",
           "p": "MF",
-          "r": 80,
+          "r": 81,
           "nat": "Germany",
           "dp": [
             "DM",
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Allan Simonsen",
           "p": "FW",
-          "r": 83,
+          "r": 86,
           "nat": "Denmark",
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Jupp Heynckes",
@@ -1752,7 +1883,8 @@
           "nat": "Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Herbert Wimmer",
@@ -1761,7 +1893,8 @@
           "nat": "Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Christian Kulik",
@@ -1770,7 +1903,8 @@
           "nat": "Germany",
           "dp": [
             "AM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Kalle Del'Haye",
@@ -1780,7 +1914,8 @@
           "dp": [
             "RW",
             "LW"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Winfried Schäfer",
@@ -1789,7 +1924,8 @@
           "nat": "Germany",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Dietmar Danner",
@@ -1799,7 +1935,8 @@
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 74
         }
       ],
       "euro": [
@@ -1832,120 +1969,133 @@
         {
           "n": "Birger Jensen",
           "p": "GK",
-          "r": 77,
+          "r": 86,
           "nat": "Denmark",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Alfons Bastijns",
           "p": "DF",
-          "r": 71,
+          "r": 80,
           "nat": "Belgium",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Eduard Krieger",
           "p": "DF",
-          "r": 69,
+          "r": 78,
           "nat": "Belgium",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Georges Leekens",
           "p": "DF",
-          "r": 76,
+          "r": 85,
           "nat": "Belgium",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Gino Maes",
           "p": "DF",
-          "r": 70,
+          "r": 79,
           "nat": "Belgium",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Julien Cools",
           "p": "MF",
-          "r": 74,
+          "r": 83,
           "nat": "Belgium",
           "dp": [
             "DM",
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Daniel De Cubber",
           "p": "MF",
-          "r": 73,
+          "r": 82,
           "nat": "Belgium",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "René Vandereycken",
           "p": "MF",
-          "r": 81,
+          "r": 90,
           "nat": "Belgium",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Lajos Kű",
           "p": "MF",
-          "r": 71,
+          "r": 80,
           "nat": "Hungary",
           "dp": [
             "AM"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Jan Sørensen",
           "p": "FW",
-          "r": 76,
+          "r": 85,
           "nat": "Denmark",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Jan Simoen",
           "p": "FW",
-          "r": 71,
+          "r": 80,
           "nat": "Belgium",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Erwin Vandenbergh",
           "p": "FW",
-          "r": 75,
+          "r": 83,
           "nat": "Belgium",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Roger Van Gool",
           "p": "FW",
-          "r": 76,
+          "r": 83,
           "nat": "Belgium",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 76
         }
       ],
       "euro": [
@@ -1978,11 +2128,12 @@
         {
           "n": "Dino Zoff",
           "p": "GK",
-          "r": 83,
+          "r": 85,
           "nat": "Italy",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Massimo Piloni",
@@ -1991,92 +2142,102 @@
           "nat": "Italy",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Claudio Gentile",
           "p": "DF",
-          "r": 80,
+          "r": 82,
           "nat": "Italy",
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Gaetano Scirea",
           "p": "DF",
-          "r": 83,
+          "r": 85,
           "nat": "Italy",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Sergio Brio",
           "p": "DF",
-          "r": 76,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Antonello Cuccureddu",
           "p": "DF",
-          "r": 75,
+          "r": 76,
           "nat": "Italy",
           "dp": [
             "LB",
             "RB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Giuseppe Furino",
           "p": "MF",
-          "r": 78,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Romeo Benetti",
           "p": "MF",
-          "r": 78,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Marco Tardelli",
           "p": "MF",
-          "r": 80,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Franco Causio",
           "p": "MF",
-          "r": 79,
+          "r": 80,
           "nat": "Italy",
           "dp": [
             "AM",
             "RM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Roberto Bettega",
           "p": "FW",
-          "r": 81,
+          "r": 83,
           "nat": "Italy",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Pietro Paolo Virdis",
@@ -2085,16 +2246,18 @@
           "nat": "Italy",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Roberto Boninsegna",
           "p": "FW",
-          "r": 79,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Giuseppe Damiani",
@@ -2104,16 +2267,18 @@
           "dp": [
             "LW",
             "CF"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Domenico Marocchino",
           "p": "MF",
-          "r": 72,
+          "r": 74,
           "nat": "Italy",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Gianfranco Zanon",
@@ -2122,7 +2287,8 @@
           "nat": "Italy",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 71
         }
       ],
       "euro": [
@@ -2155,112 +2321,124 @@
         {
           "n": "Ray Clemence",
           "p": "GK",
-          "r": 84,
+          "r": 90,
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Phil Neal",
           "p": "DF",
-          "r": 79,
+          "r": 85,
           "nat": "England",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Phil Thompson",
           "p": "DF",
-          "r": 78,
+          "r": 84,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Alan Hansen",
           "p": "DF",
-          "r": 81,
+          "r": 88,
           "nat": "Scotland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Ray Kennedy",
           "p": "MF",
-          "r": 78,
+          "r": 84,
           "nat": "England",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Emlyn Hughes",
           "p": "DF",
-          "r": 79,
+          "r": 86,
           "nat": "England",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Terry McDermott",
           "p": "MF",
-          "r": 79,
+          "r": 85,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Jimmy Case",
           "p": "MF",
-          "r": 76,
+          "r": 82,
           "nat": "England",
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Graeme Souness",
           "p": "MF",
-          "r": 83,
+          "r": 90,
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Steve Heighway",
           "p": "MF",
-          "r": 76,
+          "r": 83,
           "nat": "Republic of Ireland",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Kenny Dalglish",
           "p": "FW",
-          "r": 86,
+          "r": 91,
           "nat": "Scotland",
           "dp": [
             "SS",
             "FW"
-          ]
+          ],
+          "rBase": 86
         },
         {
           "n": "David Fairclough",
           "p": "FW",
-          "r": 70,
+          "r": 76,
           "nat": "England",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 70
         }
       ],
       "euro": [
@@ -2371,130 +2549,144 @@
         {
           "n": "Wolfgang Kneib",
           "p": "GK",
-          "r": 75,
+          "r": 83,
           "nat": "West Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Berti Vogts",
           "p": "DF",
-          "r": 82,
+          "r": 90,
           "nat": "West Germany",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Hans Klinkhammer",
           "p": "DF",
-          "r": 72,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Bernard Dietz",
           "p": "DF",
-          "r": 74,
+          "r": 82,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Winfried Schäfer",
           "p": "MF",
-          "r": 73,
+          "r": 81,
           "nat": "West Germany",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Rainer Bonhof",
           "p": "MF",
-          "r": 81,
+          "r": 89,
           "nat": "West Germany",
           "dp": [
             "CM",
             "RM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Herbert Wimmer",
           "p": "MF",
-          "r": 75,
+          "r": 83,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Christian Kulik",
           "p": "MF",
-          "r": 69,
+          "r": 77,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Uli Stielike",
           "p": "MF",
-          "r": 80,
+          "r": 88,
           "nat": "West Germany",
           "dp": [
             "DM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Hans-Jürgen Wittkamp",
           "p": "DF",
-          "r": 71,
+          "r": 79,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Frank Wohlers",
           "p": "MF",
-          "r": 70,
+          "r": 78,
           "nat": "West Germany",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Allan Simonsen",
           "p": "FW",
-          "r": 84,
+          "r": 89,
           "nat": "Denmark",
           "dp": [
             "FW",
             "AM"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Jupp Heynckes",
           "p": "FW",
-          "r": 80,
+          "r": 88,
           "nat": "West Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Henning Jensen",
           "p": "FW",
-          "r": 75,
+          "r": 81,
           "nat": "Denmark",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 75
         }
       ],
       "euro": [
@@ -2531,7 +2723,8 @@
           "nat": "Soviet Union",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Mykhailo Mykhailov",
@@ -2540,7 +2733,8 @@
           "nat": "Soviet Union",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Volodymyr Troshkin",
@@ -2549,7 +2743,8 @@
           "nat": "Soviet Union",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Mykhailo Fomenko",
@@ -2558,7 +2753,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Stefan Reshko",
@@ -2567,7 +2763,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Viktor Matviyenko",
@@ -2576,7 +2773,8 @@
           "nat": "Soviet Union",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Volodymyr Muntyan",
@@ -2586,7 +2784,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Volodymyr Veremeyev",
@@ -2595,7 +2794,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Anatoliy Konkov",
@@ -2605,7 +2805,8 @@
           "dp": [
             "DM",
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Oleh Blokhin",
@@ -2615,7 +2816,8 @@
           "dp": [
             "LW",
             "CF"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Volodymyr Onyshchenko",
@@ -2624,7 +2826,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Leonid Buryak",
@@ -2634,7 +2837,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Viktor Kolotov",
@@ -2643,7 +2847,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Anatoliy Boyko",
@@ -2652,7 +2857,8 @@
           "nat": "Soviet Union",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Petro Slobodyan",
@@ -2661,7 +2867,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Oleksandr Berezhnyi",
@@ -2670,7 +2877,8 @@
           "nat": "Soviet Union",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -2707,7 +2915,8 @@
           "nat": "Switzerland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Erminio Pianta",
@@ -2716,7 +2925,8 @@
           "nat": "Switzerland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Gianpietro Zappa",
@@ -2725,7 +2935,8 @@
           "nat": "Switzerland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Rudolf Brunnenmeier",
@@ -2734,7 +2945,8 @@
           "nat": "Switzerland",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Reto Stäuble",
@@ -2743,7 +2955,8 @@
           "nat": "Switzerland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Ruedi Heer",
@@ -2752,7 +2965,8 @@
           "nat": "Switzerland",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Karl Heinz Fischbach",
@@ -2761,7 +2975,8 @@
           "nat": "Switzerland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Iljas Katić",
@@ -2771,7 +2986,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Hansruedi Baumann",
@@ -2780,7 +2996,8 @@
           "nat": "Switzerland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Franco Cucinotta",
@@ -2789,7 +3006,8 @@
           "nat": "Switzerland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "René Botteron",
@@ -2799,7 +3017,8 @@
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Daniel Jeandupeux",
@@ -2808,7 +3027,8 @@
           "nat": "Switzerland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Peter Risi",
@@ -2817,7 +3037,8 @@
           "nat": "Switzerland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Hansjörg Pfister",
@@ -2826,7 +3047,8 @@
           "nat": "Switzerland",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Kurt Baldinger",
@@ -2835,7 +3057,8 @@
           "nat": "Switzerland",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Walter Seili",
@@ -2844,7 +3067,8 @@
           "nat": "Switzerland",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 70
         }
       ],
       "euro": [
@@ -2929,130 +3153,144 @@
         {
           "n": "Ray Clemence",
           "p": "GK",
-          "r": 84,
+          "r": 91,
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Phil Neal",
           "p": "DF",
-          "r": 79,
+          "r": 86,
           "nat": "England",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Joey Jones",
           "p": "DF",
-          "r": 71,
+          "r": 78,
           "nat": "Wales",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Tommy Smith",
           "p": "DF",
-          "r": 77,
+          "r": 84,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Emlyn Hughes",
           "p": "DF",
-          "r": 80,
+          "r": 87,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Ian Callaghan",
           "p": "MF",
-          "r": 75,
+          "r": 82,
           "nat": "England",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Terry McDermott",
           "p": "MF",
-          "r": 78,
+          "r": 86,
           "nat": "England",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Jimmy Case",
           "p": "MF",
-          "r": 75,
+          "r": 83,
           "nat": "England",
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Steve Heighway",
           "p": "MF",
-          "r": 77,
+          "r": 84,
           "nat": "Republic of Ireland",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Kevin Keegan",
           "p": "FW",
-          "r": 85,
+          "r": 92,
           "nat": "England",
           "dp": [
             "FW",
             "SS"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "Kenny Dalglish",
           "p": "FW",
-          "r": 85,
+          "r": 91,
           "nat": "Scotland",
           "dp": [
             "SS"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "David Fairclough",
           "p": "FW",
-          "r": 70,
+          "r": 77,
           "nat": "England",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Ray Kennedy",
           "p": "MF",
-          "r": 77,
+          "r": 85,
           "nat": "England",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Phil Thompson",
           "p": "DF",
-          "r": 76,
+          "r": 84,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         }
       ],
       "euro": [
@@ -3111,123 +3349,136 @@
         {
           "n": "Sepp Maier",
           "p": "GK",
-          "r": 84,
+          "r": 91,
           "nat": "West Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Johnny Hansen",
           "p": "DF",
-          "r": 71,
+          "r": 78,
           "nat": "Denmark",
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Udo Horsmann",
           "p": "DF",
-          "r": 73,
+          "r": 81,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Hans-Georg Schwarzenbeck",
           "p": "DF",
-          "r": 79,
+          "r": 85,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Franz Beckenbauer",
           "p": "DF",
-          "r": 88,
+          "r": 95,
           "nat": "West Germany",
           "dp": [
             "SW"
-          ]
+          ],
+          "rBase": 88
         },
         {
           "n": "Bernd Dürnberger",
           "p": "MF",
-          "r": 73,
+          "r": 79,
           "nat": "West Germany",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Franz Roth",
           "p": "MF",
-          "r": 75,
+          "r": 82,
           "nat": "West Germany",
           "dp": [
             "CM",
             "LM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Jupp Kapellmann",
           "p": "MF",
-          "r": 72,
+          "r": 79,
           "nat": "West Germany",
           "dp": [
             "AM",
             "LW"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Karl-Heinz Rummenigge",
           "p": "FW",
-          "r": 80,
+          "r": 88,
           "nat": "West Germany",
           "dp": [
             "FW",
             "RW"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Gerd Müller",
           "p": "FW",
-          "r": 88,
+          "r": 95,
           "nat": "West Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 88
         },
         {
           "n": "Uli Hoeneß",
           "p": "FW",
-          "r": 79,
+          "r": 86,
           "nat": "West Germany",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Rainer Zobel",
           "p": "MF",
-          "r": 71,
+          "r": 78,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Conny Torstensson",
           "p": "MF",
-          "r": 74,
+          "r": 82,
           "nat": "Sweden",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 74
         }
       ],
       "euro": [
@@ -3316,7 +3567,8 @@
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Pim Doesburg",
@@ -3325,7 +3577,8 @@
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Krijn Blaauw",
@@ -3334,7 +3587,8 @@
           "nat": "Netherlands",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Jan Poortvliet",
@@ -3343,7 +3597,8 @@
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Adri van Kraay",
@@ -3352,7 +3607,8 @@
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Gerrie Deijkers",
@@ -3361,7 +3617,8 @@
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Willy van der Kuijlen",
@@ -3371,7 +3628,8 @@
           "dp": [
             "CF",
             "AM"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Jan van der Veen",
@@ -3380,7 +3638,8 @@
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Ralf Edström",
@@ -3389,7 +3648,8 @@
           "nat": "Sweden",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Willy van de Kerkhof",
@@ -3399,7 +3659,8 @@
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "René van de Kerkhof",
@@ -3408,7 +3669,8 @@
           "nat": "Netherlands",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Harry Lubse",
@@ -3417,7 +3679,8 @@
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Gerrie van der Heijden",
@@ -3426,7 +3689,8 @@
           "nat": "Netherlands",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Jan Stevens",
@@ -3435,7 +3699,8 @@
           "nat": "Netherlands",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Piet Schrijvers",
@@ -3444,7 +3709,8 @@
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Theo Laseroms",
@@ -3453,7 +3719,8 @@
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         }
       ],
       "euro": [
@@ -3486,11 +3753,12 @@
         {
           "n": "Miguel Ángel González",
           "p": "GK",
-          "r": 78,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "García Remón",
@@ -3499,7 +3767,8 @@
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Sol",
@@ -3508,7 +3777,8 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Gregorio Benito",
@@ -3517,7 +3787,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Camacho",
@@ -3526,7 +3797,8 @@
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Pirri",
@@ -3536,16 +3808,18 @@
           "dp": [
             "CM",
             "CB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Francisco Zoco",
           "p": "DF",
-          "r": 74,
+          "r": 75,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Manuel Velázquez",
@@ -3555,7 +3829,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Günter Netzer",
@@ -3565,26 +3840,29 @@
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Amancio Amaro",
           "p": "FW",
-          "r": 80,
+          "r": 81,
           "nat": "Spain",
           "dp": [
             "RW",
             "AM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Santillana",
           "p": "FW",
-          "r": 81,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Roberto Martínez",
@@ -3593,7 +3871,8 @@
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Óscar Más",
@@ -3603,25 +3882,28 @@
           "dp": [
             "LW",
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Vicente del Bosque",
           "p": "MF",
-          "r": 78,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "José Luis",
           "p": "DF",
-          "r": 73,
+          "r": 74,
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Rubiñán",
@@ -3630,7 +3912,8 @@
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -3663,137 +3946,151 @@
         {
           "n": "Ivan Ćurković",
           "p": "GK",
-          "r": 79,
+          "r": 85,
           "nat": "Yugoslavia",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Gérard Janvion",
           "p": "DF",
-          "r": 76,
+          "r": 82,
           "nat": "France",
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Christian Lopez",
           "p": "DF",
-          "r": 78,
+          "r": 84,
           "nat": "France",
           "dp": [
             "CB",
             "RB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Oswaldo Piazza",
           "p": "DF",
-          "r": 82,
+          "r": 90,
           "nat": "Argentina",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Pierre Repellini",
           "p": "DF",
-          "r": 71,
+          "r": 77,
           "nat": "France",
           "dp": [
             "LB",
             "RB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Gérard Farison",
           "p": "DF",
-          "r": 72,
+          "r": 79,
           "nat": "France",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Dominique Bathenay",
+          "p": "MF",
+          "r": 84,
+          "nat": "France",
+          "dp": [
+            "CM",
+            "DM"
+          ],
+          "rBase": 78
+        },
+        {
+          "n": "Jean-Michel Larqué",
+          "p": "MF",
+          "r": 86,
+          "nat": "France",
+          "dp": [
+            "CM",
+            "AM"
+          ],
+          "rBase": 80
+        },
+        {
+          "n": "Christian Synaeghel",
+          "p": "MF",
+          "r": 79,
+          "nat": "France",
+          "dp": [
+            "CM",
+            "RM"
+          ],
+          "rBase": 73
+        },
+        {
+          "n": "Jacques Santini",
           "p": "MF",
           "r": 78,
           "nat": "France",
           "dp": [
             "CM",
-            "DM"
-          ]
-        },
-        {
-          "n": "Jean-Michel Larqué",
-          "p": "MF",
-          "r": 80,
-          "nat": "France",
-          "dp": [
-            "CM",
-            "AM"
-          ]
-        },
-        {
-          "n": "Christian Synaeghel",
-          "p": "MF",
-          "r": 73,
-          "nat": "France",
-          "dp": [
-            "CM",
             "RM"
-          ]
-        },
-        {
-          "n": "Jacques Santini",
-          "p": "MF",
-          "r": 72,
-          "nat": "France",
-          "dp": [
-            "CM",
-            "RM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Dominique Rocheteau",
           "p": "FW",
-          "r": 82,
+          "r": 90,
           "nat": "France",
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Hervé Revelli",
           "p": "FW",
-          "r": 80,
+          "r": 86,
           "nat": "France",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Patrick Revelli",
           "p": "FW",
-          "r": 75,
+          "r": 81,
           "nat": "France",
           "dp": [
             "LW",
             "RW"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Christian Sarramagna",
           "p": "FW",
-          "r": 72,
+          "r": 78,
           "nat": "France",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "role": "roster",
@@ -3850,7 +4147,8 @@
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Salvador Sadurní",
@@ -3859,7 +4157,8 @@
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Antonio de la Cruz",
@@ -3868,7 +4167,8 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Antonio Torres",
@@ -3877,7 +4177,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Migueli",
@@ -3886,7 +4187,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Joaquim Rifé",
@@ -3896,7 +4198,8 @@
           "dp": [
             "RB",
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Francisco Gallego",
@@ -3905,26 +4208,29 @@
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Johan Neeskens",
           "p": "MF",
-          "r": 83,
+          "r": 86,
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Johan Cruyff",
           "p": "FW",
-          "r": 89,
+          "r": 91,
           "nat": "Netherlands",
           "dp": [
             "CF",
             "AM"
-          ]
+          ],
+          "rBase": 89
         },
         {
           "n": "Juan Manuel Asensi",
@@ -3934,7 +4240,8 @@
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Charly Rexach",
@@ -3943,7 +4250,8 @@
           "nat": "Spain",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Marcial Pina",
@@ -3952,7 +4260,8 @@
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Hugo Sotil",
@@ -3962,7 +4271,8 @@
           "dp": [
             "CF",
             "AM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Carles Marinho",
@@ -3971,7 +4281,8 @@
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Tente Sánchez",
@@ -3980,7 +4291,8 @@
           "nat": "Spain",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Juan Carlos Heredia",
@@ -3989,7 +4301,8 @@
           "nat": "Spain",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 73
         }
       ],
       "euro": [
@@ -4022,121 +4335,134 @@
         {
           "n": "Sepp Maier",
           "p": "GK",
-          "r": 85,
+          "r": 92,
           "nat": "West Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "Bernd Dürnberger",
           "p": "DF",
-          "r": 73,
+          "r": 81,
           "nat": "West Germany",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Hans-Georg Schwarzenbeck",
           "p": "DF",
-          "r": 79,
+          "r": 85,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Franz Beckenbauer",
           "p": "DF",
-          "r": 89,
+          "r": 96,
           "nat": "West Germany",
           "dp": [
             "SW"
-          ]
+          ],
+          "rBase": 89
         },
         {
           "n": "Björn Andersson",
           "p": "DF",
-          "r": 71,
+          "r": 79,
           "nat": "Sweden",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Franz Roth",
           "p": "MF",
-          "r": 75,
+          "r": 82,
           "nat": "West Germany",
           "dp": [
             "LM",
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Conny Torstensson",
           "p": "MF",
-          "r": 74,
+          "r": 82,
           "nat": "Sweden",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Rainer Zobel",
           "p": "MF",
-          "r": 71,
+          "r": 77,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Jupp Kapellmann",
           "p": "MF",
-          "r": 72,
+          "r": 78,
           "nat": "West Germany",
           "dp": [
             "LW",
             "AM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Gerd Müller",
           "p": "FW",
-          "r": 89,
+          "r": 96,
           "nat": "West Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 89
         },
         {
           "n": "Uli Hoeneß",
           "p": "FW",
-          "r": 80,
+          "r": 86,
           "nat": "West Germany",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Johnny Hansen",
           "p": "DF",
-          "r": 71,
+          "r": 78,
           "nat": "Denmark",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Karl-Heinz Rummenigge",
           "p": "FW",
-          "r": 78,
+          "r": 86,
           "nat": "West Germany",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 78
         }
       ],
       "euro": [
@@ -4247,122 +4573,135 @@
         {
           "n": "David Stewart",
           "p": "GK",
-          "r": 73,
+          "r": 80,
           "nat": "Scotland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Paul Reaney",
           "p": "DF",
-          "r": 75,
+          "r": 80,
           "nat": "England",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Frank Gray",
           "p": "DF",
-          "r": 75,
+          "r": 82,
           "nat": "Scotland",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Billy Bremner",
           "p": "MF",
-          "r": 83,
+          "r": 88,
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Paul Madeley",
           "p": "DF",
-          "r": 78,
+          "r": 83,
           "nat": "England",
           "dp": [
             "CB",
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Norman Hunter",
           "p": "DF",
-          "r": 81,
+          "r": 86,
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Peter Lorimer",
           "p": "MF",
-          "r": 80,
+          "r": 87,
           "nat": "Scotland",
           "dp": [
             "RM",
             "FW"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Johnny Giles",
           "p": "MF",
-          "r": 82,
+          "r": 89,
           "nat": "Republic of Ireland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Terry Yorath",
           "p": "MF",
-          "r": 72,
+          "r": 77,
           "nat": "Wales",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Eddie Gray",
           "p": "MF",
-          "r": 75,
+          "r": 82,
           "nat": "Scotland",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Allan Clarke",
           "p": "FW",
-          "r": 79,
+          "r": 84,
           "nat": "England",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Joe Jordan",
           "p": "FW",
-          "r": 77,
+          "r": 84,
           "nat": "Scotland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Trevor Cherry",
           "p": "DF",
-          "r": 71,
+          "r": 78,
           "nat": "England",
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 71
         }
       ],
       "euro": [
@@ -4395,11 +4734,12 @@
         {
           "n": "Ivan Ćurković",
           "p": "GK",
-          "r": 80,
+          "r": 82,
           "nat": "Yugoslavia",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Daniel Rondelaere",
@@ -4408,26 +4748,29 @@
           "nat": "France",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Gérard Janvion",
           "p": "DF",
-          "r": 77,
+          "r": 79,
           "nat": "France",
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Gérard Farison",
           "p": "DF",
-          "r": 76,
+          "r": 77,
           "nat": "France",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Osvaldo Piazza",
@@ -4436,73 +4779,81 @@
           "nat": "Argentina",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Christian Lopez",
           "p": "DF",
-          "r": 79,
+          "r": 81,
           "nat": "France",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Pierre Repellini",
           "p": "DF",
-          "r": 74,
+          "r": 75,
           "nat": "France",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Jean-Michel Larqué",
           "p": "MF",
-          "r": 81,
+          "r": 83,
           "nat": "France",
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Dominique Bathenay",
           "p": "MF",
-          "r": 79,
+          "r": 81,
           "nat": "France",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Christian Synaeghel",
           "p": "MF",
-          "r": 75,
+          "r": 77,
           "nat": "France",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Hervé Revelli",
           "p": "FW",
-          "r": 81,
+          "r": 83,
           "nat": "France",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Patrick Revelli",
           "p": "FW",
-          "r": 76,
+          "r": 78,
           "nat": "France",
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Yves Triantafilos",
@@ -4512,17 +4863,19 @@
           "dp": [
             "LW",
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Jacques Santini",
           "p": "MF",
-          "r": 75,
+          "r": 76,
           "nat": "France",
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Georges Bereta",
@@ -4531,16 +4884,18 @@
           "nat": "France",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Christian Sarramagna",
           "p": "FW",
-          "r": 74,
+          "r": 76,
           "nat": "France",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 74
         }
       ],
       "euro": [
@@ -4625,131 +4980,145 @@
         {
           "n": "Miguel Reina",
           "p": "GK",
-          "r": 77,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Adelardo",
           "p": "MF",
-          "r": 77,
+          "r": 84,
           "nat": "Spain",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Ramón Heredia",
           "p": "DF",
-          "r": 72,
+          "r": 80,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Isacio Calleja",
           "p": "DF",
-          "r": 74,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Javier Capón",
           "p": "DF",
-          "r": 74,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Gonzalo Melo",
           "p": "DF",
-          "r": 69,
+          "r": 77,
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Enrique Heraldo Bezerra",
           "p": "MF",
-          "r": 72,
+          "r": 80,
           "nat": "Brazil",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Eusebio",
           "p": "MF",
-          "r": 74,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "RM",
             "AM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Luís Pereira",
           "p": "DF",
-          "r": 79,
+          "r": 87,
           "nat": "Brazil",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Luis Aragonés",
           "p": "FW",
-          "r": 83,
+          "r": 91,
           "nat": "Spain",
           "dp": [
             "AM",
             "CF"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "José Eulogio Gárate",
           "p": "FW",
-          "r": 80,
+          "r": 86,
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Alberto Fernández",
           "p": "FW",
-          "r": 73,
+          "r": 81,
           "nat": "Spain",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Roberto Ufarte",
           "p": "FW",
-          "r": 71,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Irureta",
           "p": "MF",
-          "r": 71,
+          "r": 79,
           "nat": "Spain",
           "dp": [
             "MF"
-          ]
+          ],
+          "rBase": 71
         }
       ],
       "euro": [
@@ -4782,40 +5151,44 @@
         {
           "n": "Sepp Maier",
           "p": "GK",
-          "r": 87,
+          "r": 89,
           "nat": "West Germany",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 87
         },
         {
           "n": "Johnny Hansen",
           "p": "DF",
-          "r": 73,
+          "r": 75,
           "nat": "Denmark",
           "dp": [
             "RB",
             "LB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Franz Beckenbauer",
           "p": "DF",
-          "r": 91,
+          "r": 93,
           "nat": "West Germany",
           "dp": [
             "CB",
             "DM"
-          ]
+          ],
+          "rBase": 91
         },
         {
           "n": "Hans-Georg Schwarzenbeck",
           "p": "DF",
-          "r": 77,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Paul Breitner",
@@ -4825,65 +5198,72 @@
           "dp": [
             "LB",
             "CM"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "Franz Roth",
           "p": "MF",
-          "r": 76,
+          "r": 78,
           "nat": "West Germany",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Rainer Zobel",
           "p": "MF",
-          "r": 70,
+          "r": 73,
           "nat": "West Germany",
           "dp": [
             "CM",
             "RM"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Jupp Kapellmann",
           "p": "MF",
-          "r": 72,
+          "r": 74,
           "nat": "West Germany",
           "dp": [
             "RM",
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Bernd Dürnberger",
           "p": "MF",
-          "r": 71,
+          "r": 74,
           "nat": "West Germany",
           "dp": [
             "LM",
             "CM"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Uli Hoeneß",
           "p": "FW",
-          "r": 81,
+          "r": 83,
           "nat": "West Germany",
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Gerd Müller",
           "p": "FW",
-          "r": 91,
+          "r": 93,
           "nat": "West Germany",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 91
         },
         {
           "n": "Conny Torstensson",
@@ -4893,7 +5273,8 @@
           "dp": [
             "CF",
             "AM"
-          ]
+          ],
+          "rBase": 73
         }
       ],
       "role": "roster",
@@ -4918,7 +5299,8 @@
           "nat": "Scotland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Denis Connaghan",
@@ -4927,7 +5309,8 @@
           "nat": "Scotland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Danny McGrain",
@@ -4936,25 +5319,28 @@
           "nat": "Scotland",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Billy McNeill",
           "p": "DF",
-          "r": 80,
+          "r": 81,
           "nat": "Scotland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Jim Brogan",
           "p": "DF",
-          "r": 74,
+          "r": 75,
           "nat": "Scotland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "George Connelly",
@@ -4964,7 +5350,8 @@
           "dp": [
             "CB",
             "DM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Steve Murray",
@@ -4973,26 +5360,29 @@
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Bobby Murdoch",
           "p": "MF",
-          "r": 79,
+          "r": 80,
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Kenny Dalglish",
           "p": "FW",
-          "r": 82,
+          "r": 84,
           "nat": "Scotland",
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Harry Hood",
@@ -5001,7 +5391,8 @@
           "nat": "Scotland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Bobby Lennox",
@@ -5011,16 +5402,18 @@
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Jimmy Johnstone",
           "p": "FW",
-          "r": 82,
+          "r": 83,
           "nat": "Scotland",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Tommy Callaghan",
@@ -5029,7 +5422,8 @@
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Paul Wilson",
@@ -5038,7 +5432,8 @@
           "nat": "Scotland",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Dixie Deans",
@@ -5047,7 +5442,8 @@
           "nat": "Scotland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Pat McCluskey",
@@ -5057,7 +5453,8 @@
           "dp": [
             "CB",
             "DM"
-          ]
+          ],
+          "rBase": 73
         }
       ],
       "euro": [
@@ -5172,7 +5569,8 @@
           "nat": "Hungary",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "László Borbély",
@@ -5181,7 +5579,8 @@
           "nat": "Hungary",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Péter Kellner",
@@ -5190,7 +5589,8 @@
           "nat": "Hungary",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Sándor Kondás",
@@ -5199,7 +5599,8 @@
           "nat": "Hungary",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Ede Dunai",
@@ -5208,7 +5609,8 @@
           "nat": "Hungary",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "János Harsányi",
@@ -5217,7 +5619,8 @@
           "nat": "Hungary",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Antal Dunai",
@@ -5226,7 +5629,8 @@
           "nat": "Hungary",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Ferenc Bene",
@@ -5236,7 +5640,8 @@
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "János Göröcs",
@@ -5245,7 +5650,8 @@
           "nat": "Hungary",
           "dp": [
             "AM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "László Fazekas",
@@ -5255,7 +5661,8 @@
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Imre Juhász",
@@ -5264,7 +5671,8 @@
           "nat": "Hungary",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Géza Tóth",
@@ -5273,7 +5681,8 @@
           "nat": "Hungary",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Béla Tóth",
@@ -5282,7 +5691,8 @@
           "nat": "Hungary",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Zoltán Nagy",
@@ -5291,7 +5701,8 @@
           "nat": "Hungary",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Sándor Zámbó",
@@ -5300,7 +5711,8 @@
           "nat": "Hungary",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Mihály Kozma",
@@ -5309,7 +5721,8 @@
           "nat": "Hungary",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -5368,113 +5781,125 @@
         {
           "n": "Heinz Stuy",
           "p": "GK",
-          "r": 77,
+          "r": 84,
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Wim Suurbier",
           "p": "DF",
-          "r": 77,
+          "r": 84,
           "nat": "Netherlands",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Barry Hulshoff",
           "p": "DF",
-          "r": 75,
+          "r": 82,
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Horst Blankenburg",
           "p": "DF",
-          "r": 73,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Ruud Krol",
           "p": "DF",
-          "r": 80,
+          "r": 86,
           "nat": "Netherlands",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Johan Neeskens",
           "p": "MF",
-          "r": 85,
+          "r": 91,
           "nat": "Netherlands",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "Arie Haan",
           "p": "MF",
-          "r": 79,
+          "r": 85,
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Gerrie Mühren",
           "p": "MF",
-          "r": 75,
+          "r": 82,
           "nat": "Netherlands",
           "dp": [
             "MF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Johan Cruyff",
           "p": "FW",
-          "r": 89,
+          "r": 95,
           "nat": "Netherlands",
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 89
         },
         {
           "n": "Johnny Rep",
           "p": "FW",
-          "r": 79,
+          "r": 85,
           "nat": "Netherlands",
           "dp": [
             "RW",
             "FW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Piet Keizer",
           "p": "FW",
-          "r": 80,
+          "r": 87,
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Rob Rensenbrink",
           "p": "FW",
-          "r": 77,
+          "r": 83,
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 77
         }
       ],
       "euro": [
@@ -5537,7 +5962,8 @@
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Graham Moseley",
@@ -5546,7 +5972,8 @@
           "nat": "England",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Ron Webster",
@@ -5555,7 +5982,8 @@
           "nat": "England",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "David Nish",
@@ -5564,7 +5992,8 @@
           "nat": "England",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Roy McFarland",
@@ -5573,7 +6002,8 @@
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Colin Todd",
@@ -5582,7 +6012,8 @@
           "nat": "England",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "John Robson",
@@ -5591,16 +6022,18 @@
           "nat": "England",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Archie Gemmill",
           "p": "MF",
-          "r": 79,
+          "r": 81,
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Henry Newton",
@@ -5610,7 +6043,8 @@
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Alan Durban",
@@ -5620,7 +6054,8 @@
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Kevin Hector",
@@ -5630,7 +6065,8 @@
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "John O'Hare",
@@ -5639,7 +6075,8 @@
           "nat": "Scotland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Alan Hinton",
@@ -5649,7 +6086,8 @@
           "dp": [
             "LW",
             "RW"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Roger Davies",
@@ -5658,7 +6096,8 @@
           "nat": "England",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Steve Powell",
@@ -5668,7 +6107,8 @@
           "dp": [
             "RB",
             "CM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Terry Hennessey",
@@ -5678,7 +6118,8 @@
           "dp": [
             "CB",
             "DM"
-          ]
+          ],
+          "rBase": 74
         }
       ],
       "euro": [
@@ -5711,123 +6152,136 @@
         {
           "n": "Dino Zoff",
           "p": "GK",
-          "r": 85,
+          "r": 89,
           "nat": "Italy",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 85
         },
         {
           "n": "Sandro Salvadore",
           "p": "DF",
-          "r": 77,
+          "r": 82,
           "nat": "Italy",
           "dp": [
             "CB",
             "SW"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Francesco Morini",
           "p": "DF",
-          "r": 76,
+          "r": 83,
           "nat": "Italy",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Luciano Marchetti",
           "p": "DF",
-          "r": 72,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Giuseppe Longobucco",
           "p": "DF",
-          "r": 70,
+          "r": 77,
           "nat": "Italy",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Romeo Benetti",
           "p": "MF",
-          "r": 76,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "DM",
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Giuseppe Furino",
           "p": "MF",
-          "r": 76,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Fabio Capello",
           "p": "MF",
-          "r": 81,
+          "r": 88,
           "nat": "Italy",
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Franco Causio",
           "p": "MF",
-          "r": 79,
+          "r": 84,
           "nat": "Italy",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Antonello Cuccureddu",
           "p": "DF",
-          "r": 72,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "José Altafini",
           "p": "FW",
-          "r": 80,
+          "r": 87,
           "nat": "Brazil",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Pietro Anastasi",
           "p": "FW",
-          "r": 80,
+          "r": 84,
           "nat": "Italy",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Roberto Bettega",
           "p": "FW",
-          "r": 80,
+          "r": 85,
           "nat": "Italy",
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 80
         }
       ],
       "euro": [
@@ -5912,11 +6366,12 @@
         {
           "n": "Andrés Junquera",
           "p": "GK",
-          "r": 75,
+          "r": 74,
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "García Remón",
@@ -5925,7 +6380,8 @@
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "José Luis",
@@ -5934,7 +6390,8 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Gregorio Benito",
@@ -5943,7 +6400,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Antonio Benito",
@@ -5952,16 +6410,18 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Francisco Zoco",
           "p": "DF",
-          "r": 76,
+          "r": 75,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Manuel Sanchís Martínez",
@@ -5970,7 +6430,8 @@
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Pirri",
@@ -5980,16 +6441,18 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Ignacio Zoco",
           "p": "MF",
-          "r": 76,
+          "r": 77,
           "nat": "Spain",
           "dp": [
             "DM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Amancio Amaro",
@@ -5999,16 +6462,18 @@
           "dp": [
             "RW",
             "AM"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Pedro de Felipe",
           "p": "DF",
-          "r": 74,
+          "r": 75,
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Aguilar",
@@ -6017,7 +6482,8 @@
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Santillana",
@@ -6026,7 +6492,8 @@
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Óscar Más",
@@ -6036,7 +6503,8 @@
           "dp": [
             "LW",
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Vicente del Bosque",
@@ -6045,7 +6513,8 @@
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Macanás",
@@ -6054,7 +6523,8 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -6087,122 +6557,135 @@
         {
           "n": "Heinz Stuy",
           "p": "GK",
-          "r": 77,
+          "r": 84,
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Wim Suurbier",
           "p": "DF",
-          "r": 77,
+          "r": 84,
           "nat": "Netherlands",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Barry Hulshoff",
           "p": "DF",
-          "r": 75,
+          "r": 82,
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Horst Blankenburg",
           "p": "DF",
-          "r": 73,
+          "r": 80,
           "nat": "West Germany",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Ruud Krol",
           "p": "DF",
-          "r": 79,
+          "r": 86,
           "nat": "Netherlands",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Johan Neeskens",
           "p": "MF",
-          "r": 84,
+          "r": 91,
           "nat": "Netherlands",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Arie Haan",
           "p": "MF",
-          "r": 78,
+          "r": 85,
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Gerrie Mühren",
           "p": "MF",
-          "r": 75,
+          "r": 82,
           "nat": "Netherlands",
           "dp": [
             "MF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Sjaak Swart",
           "p": "FW",
-          "r": 75,
+          "r": 82,
           "nat": "Netherlands",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Johan Cruyff",
           "p": "FW",
-          "r": 90,
+          "r": 96,
           "nat": "Netherlands",
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 90
         },
         {
           "n": "Piet Keizer",
           "p": "FW",
-          "r": 81,
+          "r": 88,
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Johnny Rep",
           "p": "FW",
-          "r": 77,
+          "r": 84,
           "nat": "Netherlands",
           "dp": [
             "RW",
             "FW"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Rob Rensenbrink",
           "p": "FW",
-          "r": 76,
+          "r": 83,
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 76
         }
       ],
       "euro": [
@@ -6235,11 +6718,12 @@
         {
           "n": "José Henrique",
           "p": "GK",
-          "r": 77,
+          "r": 80,
           "nat": "Portugal",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Manuel Bento",
@@ -6248,44 +6732,49 @@
           "nat": "Portugal",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Adolfo Calisto",
           "p": "DF",
-          "r": 74,
+          "r": 76,
           "nat": "Portugal",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Humberto Coelho",
           "p": "DF",
-          "r": 79,
+          "r": 80,
           "nat": "Portugal",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Jacinto Santos",
           "p": "DF",
-          "r": 75,
+          "r": 76,
           "nat": "Portugal",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "António Simões",
           "p": "MF",
-          "r": 78,
+          "r": 80,
           "nat": "Portugal",
           "dp": [
             "LM",
             "AM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Toni",
@@ -6295,7 +6784,8 @@
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Adriano Correia",
@@ -6304,7 +6794,8 @@
           "nat": "Portugal",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Eusébio",
@@ -6314,17 +6805,19 @@
           "dp": [
             "CF",
             "RW"
-          ]
+          ],
+          "rBase": 86
         },
         {
           "n": "Jaime Graça",
           "p": "MF",
-          "r": 78,
+          "r": 80,
           "nat": "Portugal",
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Nené",
@@ -6334,7 +6827,8 @@
           "dp": [
             "LW",
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Rui Jordão",
@@ -6343,7 +6837,8 @@
           "nat": "Portugal",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Artur Correia",
@@ -6352,7 +6847,8 @@
           "nat": "Portugal",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Messias",
@@ -6361,7 +6857,8 @@
           "nat": "Portugal",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Vítor Martins",
@@ -6370,7 +6867,8 @@
           "nat": "Portugal",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Diamantino Costa",
@@ -6379,7 +6877,8 @@
           "nat": "Portugal",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 74
         }
       ],
       "euro": [
@@ -6412,11 +6911,12 @@
         {
           "n": "Evan Williams",
           "p": "GK",
-          "r": 75,
+          "r": 76,
           "nat": "Scotland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Denis Connaghan",
@@ -6425,25 +6925,28 @@
           "nat": "Scotland",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Jim Craig",
           "p": "DF",
-          "r": 75,
+          "r": 77,
           "nat": "Scotland",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Billy McNeill",
           "p": "DF",
-          "r": 81,
+          "r": 82,
           "nat": "Scotland",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "George Connelly",
@@ -6453,55 +6956,61 @@
           "dp": [
             "CB",
             "DM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Tommy Gemmell",
           "p": "DF",
-          "r": 78,
+          "r": 80,
           "nat": "Scotland",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Jim Brogan",
           "p": "DF",
-          "r": 74,
+          "r": 75,
           "nat": "Scotland",
           "dp": [
             "LB",
             "CB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Bobby Murdoch",
           "p": "MF",
-          "r": 79,
+          "r": 80,
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Bobby Lennox",
           "p": "FW",
-          "r": 78,
+          "r": 79,
           "nat": "Scotland",
           "dp": [
             "RW",
             "CF"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Kenny Dalglish",
           "p": "FW",
-          "r": 81,
+          "r": 83,
           "nat": "Scotland",
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Lou Macari",
@@ -6510,16 +7019,18 @@
           "nat": "Scotland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Jimmy Johnstone",
           "p": "FW",
-          "r": 82,
+          "r": 84,
           "nat": "Scotland",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Tommy Callaghan",
@@ -6528,7 +7039,8 @@
           "nat": "Scotland",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Harry Hood",
@@ -6537,7 +7049,8 @@
           "nat": "Scotland",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "David Hay",
@@ -6547,7 +7060,8 @@
           "dp": [
             "CM",
             "RB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Danny McGrain",
@@ -6556,7 +7070,8 @@
           "nat": "Scotland",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 78
         }
       ],
       "euro": [
@@ -6615,115 +7130,127 @@
         {
           "n": "Ivano Bordon",
           "p": "GK",
-          "r": 76,
+          "r": 83,
           "nat": "Italy",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Tarcisio Burgnich",
           "p": "DF",
-          "r": 80,
+          "r": 86,
           "nat": "Italy",
           "dp": [
             "RB",
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Mauro Bellugi",
           "p": "DF",
-          "r": 74,
+          "r": 81,
           "nat": "Italy",
           "dp": [
             "CB",
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Mario Giubertoni",
           "p": "DF",
-          "r": 72,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Giacinto Facchetti",
           "p": "DF",
-          "r": 83,
+          "r": 89,
           "nat": "Italy",
           "dp": [
             "LB",
             "SW"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Gabriele Oriali",
           "p": "MF",
-          "r": 76,
+          "r": 83,
           "nat": "Italy",
           "dp": [
             "DM"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Gianfranco Bedin",
           "p": "MF",
-          "r": 72,
+          "r": 78,
           "nat": "Italy",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Mario Frustalupi",
           "p": "MF",
-          "r": 72,
+          "r": 79,
           "nat": "Italy",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Jair",
           "p": "FW",
-          "r": 76,
+          "r": 82,
           "nat": "Brazil",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Sandro Mazzola",
           "p": "FW",
-          "r": 83,
+          "r": 89,
           "nat": "Italy",
           "dp": [
             "AM",
             "SS"
-          ]
+          ],
+          "rBase": 83
         },
         {
           "n": "Roberto Boninsegna",
           "p": "FW",
-          "r": 80,
+          "r": 85,
           "nat": "Italy",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Mario Corso",
           "p": "MF",
-          "r": 78,
+          "r": 84,
           "nat": "Italy",
           "dp": [
             "LW",
             "AM"
-          ]
+          ],
+          "rBase": 78
         }
       ],
       "euro": [
@@ -6834,142 +7361,157 @@
         {
           "n": "Heinz Stuy",
           "p": "GK",
-          "r": 77,
+          "r": 84,
           "nat": "Netherlands",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Wim Suurbier",
           "p": "DF",
-          "r": 77,
+          "r": 85,
           "nat": "Netherlands",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "Velibor Vasović",
           "p": "DF",
-          "r": 80,
+          "r": 88,
           "nat": "Yugoslavia",
           "dp": [
             "SW",
             "CB"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Barry Hulshoff",
           "p": "DF",
-          "r": 75,
+          "r": 83,
           "nat": "Netherlands",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Horst Blankenburg",
           "p": "DF",
-          "r": 73,
+          "r": 81,
           "nat": "West Germany",
           "dp": [
             "LB",
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Johan Neeskens",
           "p": "MF",
-          "r": 84,
+          "r": 91,
           "nat": "Netherlands",
           "dp": [
             "CM",
             "DM"
-          ]
+          ],
+          "rBase": 84
         },
         {
           "n": "Nico Rijnders",
           "p": "MF",
-          "r": 71,
+          "r": 79,
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Gerrie Mühren",
           "p": "MF",
-          "r": 75,
+          "r": 83,
           "nat": "Netherlands",
           "dp": [
             "MF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Arie Haan",
           "p": "MF",
-          "r": 78,
+          "r": 85,
           "nat": "Netherlands",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Sjaak Swart",
           "p": "FW",
-          "r": 75,
+          "r": 83,
           "nat": "Netherlands",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Johan Cruyff",
           "p": "FW",
-          "r": 90,
+          "r": 97,
           "nat": "Netherlands",
           "dp": [
             "CF",
             "SS"
-          ]
+          ],
+          "rBase": 90
         },
         {
           "n": "Piet Keizer",
           "p": "FW",
-          "r": 81,
+          "r": 89,
           "nat": "Netherlands",
           "dp": [
             "LW"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Dick van Dijk",
           "p": "FW",
-          "r": 74,
+          "r": 82,
           "nat": "Netherlands",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Ruud Krol",
           "p": "DF",
-          "r": 78,
+          "r": 86,
           "nat": "Netherlands",
           "dp": [
             "LB",
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Johan Boskamp",
           "p": "MF",
-          "r": 69,
+          "r": 77,
           "nat": "Netherlands",
           "dp": [
             "MF"
-          ]
+          ],
+          "rBase": 69
         }
       ],
       "euro": [
@@ -7002,11 +7544,12 @@
         {
           "n": "Miguel Reina",
           "p": "GK",
-          "r": 78,
+          "r": 80,
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Pacheco",
@@ -7015,7 +7558,8 @@
           "nat": "Spain",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Jorge Melo",
@@ -7024,7 +7568,8 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Iglesias",
@@ -7033,7 +7578,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Ovejero",
@@ -7042,7 +7588,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Eusebio Bejarano",
@@ -7051,17 +7598,19 @@
           "nat": "Spain",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Adelardo",
           "p": "MF",
-          "r": 80,
+          "r": 82,
           "nat": "Spain",
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 80
         },
         {
           "n": "Luis Aragonés",
@@ -7071,7 +7620,8 @@
           "dp": [
             "AM",
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Salcedo",
@@ -7080,16 +7630,18 @@
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "José Eulogio Gárate",
           "p": "FW",
-          "r": 81,
+          "r": 83,
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 81
         },
         {
           "n": "Javier Irureta",
@@ -7099,7 +7651,8 @@
           "dp": [
             "RM",
             "AM"
-          ]
+          ],
+          "rBase": 77
         },
         {
           "n": "José Armando Ufarte",
@@ -7108,7 +7661,8 @@
           "nat": "Spain",
           "dp": [
             "RW"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Alberto",
@@ -7117,7 +7671,8 @@
           "nat": "Spain",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Calleja",
@@ -7126,7 +7681,8 @@
           "nat": "Spain",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Benegas",
@@ -7135,7 +7691,8 @@
           "nat": "Spain",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Orozco",
@@ -7144,7 +7701,8 @@
           "nat": "Spain",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 72
         }
       ],
       "euro": [
@@ -7255,111 +7813,123 @@
         {
           "n": "Takis Ikonomopoulos",
           "p": "GK",
-          "r": 73,
+          "r": 82,
           "nat": "Greece",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Nikos Tomaras",
           "p": "DF",
-          "r": 72,
+          "r": 81,
           "nat": "Greece",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Nikos Sourpis",
           "p": "DF",
-          "r": 72,
+          "r": 81,
           "nat": "Greece",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Stelios Eleftherakis",
           "p": "DF",
-          "r": 73,
+          "r": 82,
           "nat": "Greece",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Nikos Kamaras",
           "p": "DF",
-          "r": 71,
+          "r": 80,
           "nat": "Greece",
           "dp": [
             "LB"
-          ]
+          ],
+          "rBase": 71
         },
         {
           "n": "Kostas Vlachos",
           "p": "DF",
-          "r": 72,
+          "r": 81,
           "nat": "Greece",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Mimis Domazos",
           "p": "MF",
-          "r": 82,
+          "r": 91,
           "nat": "Greece",
           "dp": [
             "CM",
             "AM"
-          ]
+          ],
+          "rBase": 82
         },
         {
           "n": "Kostas Fylakouris",
           "p": "MF",
-          "r": 73,
+          "r": 82,
           "nat": "Greece",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Antonis Grammos",
           "p": "MF",
-          "r": 72,
+          "r": 81,
           "nat": "Greece",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 72
         },
         {
           "n": "Antonis Antoniadis",
           "p": "FW",
-          "r": 79,
+          "r": 88,
           "nat": "Greece",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Giorgos Kapsis",
           "p": "FW",
-          "r": 73,
+          "r": 82,
           "nat": "Greece",
           "dp": [
             "FW"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Vaggelis Kalogiannis",
           "p": "MF",
-          "r": 69,
+          "r": 78,
           "nat": "Greece",
           "dp": [
             "MF"
-          ]
+          ],
+          "rBase": 69
         }
       ],
       "euro": [
@@ -7422,7 +7992,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Radomir Vukčević",
@@ -7431,7 +8002,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 69
         },
         {
           "n": "Zoran Jelikić",
@@ -7440,7 +8012,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "RB"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Kiril Dojčinovski",
@@ -7449,7 +8022,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 76
         },
         {
           "n": "Miroslav Pavlović",
@@ -7458,7 +8032,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Jovan Aćimović",
@@ -7467,7 +8042,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Slobodan Janković",
@@ -7476,7 +8052,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 75
         },
         {
           "n": "Dragan Holcer",
@@ -7485,7 +8062,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CB"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Vojin Lazarević",
@@ -7494,7 +8072,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Dušan Savić",
@@ -7503,7 +8082,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 78
         },
         {
           "n": "Trifun Mihajlović",
@@ -7512,7 +8092,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "LM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Branko Klenkovski",
@@ -7521,7 +8102,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "RM"
-          ]
+          ],
+          "rBase": 73
         },
         {
           "n": "Petar Krivokuća",
@@ -7530,7 +8112,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CM"
-          ]
+          ],
+          "rBase": 74
         },
         {
           "n": "Nikola Damjanac",
@@ -7539,7 +8122,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "GK"
-          ]
+          ],
+          "rBase": 70
         },
         {
           "n": "Vladislav Bogićević",
@@ -7549,7 +8133,8 @@
           "dp": [
             "AM",
             "CM"
-          ]
+          ],
+          "rBase": 79
         },
         {
           "n": "Stevan Ostojić",
@@ -7558,7 +8143,8 @@
           "nat": "Yugoslavia",
           "dp": [
             "CF"
-          ]
+          ],
+          "rBase": 74
         }
       ],
       "euro": [
