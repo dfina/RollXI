@@ -1,6 +1,6 @@
 {
   "$comment": "Roll XI content target. This file is the SINGLE SOURCE OF TRUTH for what the finished dataset should contain. It declares scope as rules. scripts/coverage.mjs derives progress from the canonical decade shards and can prove depth/completeness only for editions where expectedRostersPerEdition is populated. Do not hand-edit progress into this file: progress is derived. Only edit this file to change the goal or to add researched expected counts.",
-  "version": "1.8",
+  "version": "1.9",
   "updated": "2026-12-02",
   "stageCodes": {
     "W": "Winner",
@@ -43,9 +43,15 @@
         "1996-97": 18,
         "1997-98": 18,
         "1998-99": 18,
-        "1999-00": 18
+        "1999-00": 18,
+        "2020-21": 20,
+        "2021-22": 20,
+        "2022-23": 20,
+        "2023-24": 20,
+        "2024-25": 20,
+        "2025-26": 20
       },
-      "$expectedRostersNote": "Each Serie A season from 1994-95 through 1999-00 has a researched 18-club field. Other seasons remain unproven until their expected counts are populated."
+      "$expectedRostersNote": "Each season from 1994-95 through 1999-00 has a researched 18-club field. Each season from 2020-21 through 2025-26 has a verified 20-club field. Other seasons remain unproven until their expected counts are populated."
     },
     {
       "id": "euro-ec-ucl",

@@ -140,6 +140,7 @@ export const CREST_PAGE_OVERRIDES = {
   "psv eindhoven": "PSV Eindhoven",
   "panathinaikos": "Panathinaikos F.C.",
   "padova": "Calcio Padova",
+  "pisa": "Pisa SC",
   "paris saint-germain": "Paris Saint-Germain F.C.",
   "partizan belgrade": "FK Partizan",
   "pasching": "FC Juniors OÖ",

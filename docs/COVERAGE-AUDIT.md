@@ -1148,3 +1148,37 @@ broad where the available season evidence supports only a broad role.
 The 18-club target takes measured Serie A coverage to 108 playable rosters
 across six consecutive complete seasons, from 1994–95 through 1999–00.
 The next season in the coverage report is 1993–94.
+
+## Roll XI Serie A 2025–26 coverage expansion
+
+2 December 2026
+
+The [Lega Serie A final classification](https://images.legaseriea.it/image/private/fl_attachment/prd/qh1hx4kdoeqm5bxyn9lo.pdf)
+confirms a 20-club field. [BDFutbol's 2025–26 season index](https://www.bdfutbol.com/en/t/tita2025-26.html)
+and its individual club pages supply league-minutes evidence. The 19 new
+rosters each contain 16 players: two goalkeepers and the 14 outfield players
+with the most league minutes. Appearances break outfield minutes ties.
+AS Roma, Como, Cagliari, and Lecce each used one goalkeeper in every
+league minute. Pierluigi Gollini, Mauro Vigorito, Giuseppe Ciocci, and
+Jasper Samooja fill the reserve slots based on documented matchday call-ups.
+Fiorentina retains its existing 16-player Conference League squad and its
+canonical club-season ID.
+
+[UEFA's Champions League results](https://www.uefa.com/uefachampionsleague/news/029c-1e9a2f63fe2d-ebf9ad643892-1000--champions-league-2025-26-all-the-results/)
+cover Atalanta, Inter, Juventus, and Napoli. The
+[Europa League results](https://www.uefa.com/uefaeuropaleague/news/029c-1e9ad67620f2-05c31d01f0f4-1000--2025-26-europa-league-all-the-league-phase-results/)
+confirm Bologna's quarter-final and AS Roma's round of 16. The new rows
+include these competition links. The existing stage codes represent
+Champions League knockout play-off exits as main-draw appearances.
+
+Starter ratings combine nearby Roll XI player records, league performance,
+and player participation. The [Lega Serie A season awards](https://en.legaseriea.it/serie-a/news/the-mvps-of-serie-a-2025-2026)
+inform individual editorial adjustments. All estimates are inputs to the
+career-tier-v4 recalibration.
+
+The previous five Serie A editions, 2020–21 through 2024–25, were compared
+club by club with their BDFutbol final tables. Each already had the correct
+20 playable clubs. The coverage target now records 20 squads for each
+season from 2020–21 through 2025–26. This block contributes 120 squads,
+bringing coverage across all verified Serie A seasons to 228 squads in
+12 editions. The older expansion resumes at 1993–94.
